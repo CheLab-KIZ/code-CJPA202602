@@ -1,0 +1,315 @@
+#NEXUS
+[R-package APE, Sat Jan 24 15:51:03 2026]
+
+BEGIN TAXA;
+	DIMENSIONS NTAX = 151;
+	TAXLABELS
+		Ingerana_borealis
+		Ingerana_tenasserimensis
+		Occidozyga_lima
+		Occidozyga_berbeza
+		Nannophrys_marmorata
+		Nannophrys_ceylonensis
+		Hoplobatrachus_occipitalis
+		Hoplobatrachus_litoralis
+		Hoplobatrachus_tigerinus
+		Hoplobatrachus_crassus
+		Euphlyctis_ehrenbergii
+		Euphlyctis_cyanophlyctis
+		Sphaerotheca_bengaluru
+		Sphaerotheca_maskeyi
+		Sphaerotheca_dobsonii
+		Sphaerotheca_pluvialis
+		Sphaerotheca_breviceps
+		Minervarya_kalinga
+		Minervarya_nilagirica
+		Minervarya_keralensis
+		Minervarya_gomantaki
+		Minervarya_krishnan
+		Minervarya_syhadrensis
+		Minervarya_sahyadris
+		Minervarya_agricola
+		Minervarya_nepalensis
+		Minervarya_pierrei
+		Minervarya_teraiensis
+		Minervarya_asmati
+		Minervarya_chiangmaiensis
+		Minervarya_mysorensis
+		Minervarya_goemchi
+		Minervarya_brevipalmata
+		Minervarya_greenii
+		Minervarya_kirtisinghei
+		Minervarya_marathi
+		Minervarya_cepfi
+		Minervarya_rufescens
+		Minervarya_kadar
+		Minervarya_manoharani
+		Minervarya_neilcoxi
+		Minervarya_andamanensis
+		Minervarya_muangkanensis
+		Fejervarya_vittigera
+		Fejervarya_moodiei
+		Fejervarya_cancrivora
+		Fejervarya_iskandari
+		Fejervarya_kupitzi
+		Fejervarya_orissaensis
+		Fejervarya_triora
+		Fejervarya_sakishimensis
+		Fejervarya_kawamurai
+		Fejervarya_multistriata
+		Fejervarya_limnocharis
+		Nanorana_blanfordii
+		Nanorana_conaensis
+		Nanorana_medogensis
+		Nanorana_maculosa
+		Nanorana_arnoldi
+		Nanorana_chayuensis
+		Nanorana_rarica
+		Nanorana_rostandi
+		Nanorana_polunini
+		Nanorana_vicina
+		Nanorana_xuelinensis
+		Nanorana_ercepeae
+		Nanorana_liebigii
+		Nanorana_parkeri
+		Nanorana_ventripunctata
+		Nanorana_pleskei
+		Nanorana_quadranus
+		Nanorana_kangxianensis
+		Nanorana_taihangnica
+		Nanorana_yunnanensis
+		Nanorana_phrynoides
+		Nanorana_sichuanensis
+		Nanorana_aenea
+		Nanorana_unculuanus
+		Quasipaa_boulengeri
+		Quasipaa_robertingeri
+		Quasipaa_fasciculispina
+		Quasipaa_verrucospinosa
+		Quasipaa_delacouri
+		Quasipaa_yei
+		Quasipaa_shini
+		Quasipaa_exilispinosa
+		Quasipaa_spinosa
+		Quasipaa_jiulongensis
+		Chrysopaa_sternosignata
+		Limnonectes_tweediei
+		Limnonectes_microdiscus
+		Limnonectes_dammermani
+		Limnonectes_kadarsani
+		Limnonectes_lauhachindai
+		Limnonectes_savan
+		Limnonectes_dabanus
+		Limnonectes_gyldenstolpei
+		Limnonectes_hascheanus
+		Limnonectes_limborgi
+		Limnonectes_macrognathus
+		Limnonectes_plicatellus
+		Limnonectes_pseudodoriae
+		Limnonectes_doriae
+		Limnonectes_nitidus
+		Limnonectes_coffeatus
+		Limnonectes_kohchangae
+		Limnonectes_sisikdagu
+		Limnonectes_kuhlii
+		Limnonectes_kong
+		Limnonectes_asperatus
+		Limnonectes_hikidai
+		Limnonectes_khasianus
+		Limnonectes_cintalubang
+		Limnonectes_longchuanensis
+		Limnonectes_taylori
+		Limnonectes_megastomias
+		Limnonectes_isanensis
+		Limnonectes_nguyenorum
+		Limnonectes_jarujini
+		Limnonectes_namiyei
+		Limnonectes_fujianensis
+		Limnonectes_bannaensis
+		Limnonectes_utara
+		Limnonectes_finchi
+		Limnonectes_parvus
+		Limnonectes_palavanensis
+		Limnonectes_leytensis
+		Limnonectes_acanthi
+		Limnonectes_microtympanum
+		Limnonectes_arathooni
+		Limnonectes_magnus
+		Limnonectes_diuatus
+		Limnonectes_woodworthi
+		Limnonectes_visayanus
+		Limnonectes_macrocephalus
+		Limnonectes_modestus
+		Limnonectes_heinrichi
+		Limnonectes_larvaepartus
+		Limnonectes_paramacrodon
+		Limnonectes_macrodon
+		Limnonectes_shompenorum
+		Limnonectes_ingeri
+		Limnonectes_malesianus
+		Limnonectes_blythii
+		Limnonectes_ibanorum
+		Limnonectes_poilani
+		Limnonectes_grunniens
+		Limnonectes_leporinus
+		Limnonectes_fragilis
+		Limnonectes_fastigatus
+		Limnonectes_kiziriani
+	;
+END;
+BEGIN TREES;
+	TRANSLATE
+		1	Ingerana_borealis,
+		2	Ingerana_tenasserimensis,
+		3	Occidozyga_lima,
+		4	Occidozyga_berbeza,
+		5	Nannophrys_marmorata,
+		6	Nannophrys_ceylonensis,
+		7	Hoplobatrachus_occipitalis,
+		8	Hoplobatrachus_litoralis,
+		9	Hoplobatrachus_tigerinus,
+		10	Hoplobatrachus_crassus,
+		11	Euphlyctis_ehrenbergii,
+		12	Euphlyctis_cyanophlyctis,
+		13	Sphaerotheca_bengaluru,
+		14	Sphaerotheca_maskeyi,
+		15	Sphaerotheca_dobsonii,
+		16	Sphaerotheca_pluvialis,
+		17	Sphaerotheca_breviceps,
+		18	Minervarya_kalinga,
+		19	Minervarya_nilagirica,
+		20	Minervarya_keralensis,
+		21	Minervarya_gomantaki,
+		22	Minervarya_krishnan,
+		23	Minervarya_syhadrensis,
+		24	Minervarya_sahyadris,
+		25	Minervarya_agricola,
+		26	Minervarya_nepalensis,
+		27	Minervarya_pierrei,
+		28	Minervarya_teraiensis,
+		29	Minervarya_asmati,
+		30	Minervarya_chiangmaiensis,
+		31	Minervarya_mysorensis,
+		32	Minervarya_goemchi,
+		33	Minervarya_brevipalmata,
+		34	Minervarya_greenii,
+		35	Minervarya_kirtisinghei,
+		36	Minervarya_marathi,
+		37	Minervarya_cepfi,
+		38	Minervarya_rufescens,
+		39	Minervarya_kadar,
+		40	Minervarya_manoharani,
+		41	Minervarya_neilcoxi,
+		42	Minervarya_andamanensis,
+		43	Minervarya_muangkanensis,
+		44	Fejervarya_vittigera,
+		45	Fejervarya_moodiei,
+		46	Fejervarya_cancrivora,
+		47	Fejervarya_iskandari,
+		48	Fejervarya_kupitzi,
+		49	Fejervarya_orissaensis,
+		50	Fejervarya_triora,
+		51	Fejervarya_sakishimensis,
+		52	Fejervarya_kawamurai,
+		53	Fejervarya_multistriata,
+		54	Fejervarya_limnocharis,
+		55	Nanorana_blanfordii,
+		56	Nanorana_conaensis,
+		57	Nanorana_medogensis,
+		58	Nanorana_maculosa,
+		59	Nanorana_arnoldi,
+		60	Nanorana_chayuensis,
+		61	Nanorana_rarica,
+		62	Nanorana_rostandi,
+		63	Nanorana_polunini,
+		64	Nanorana_vicina,
+		65	Nanorana_xuelinensis,
+		66	Nanorana_ercepeae,
+		67	Nanorana_liebigii,
+		68	Nanorana_parkeri,
+		69	Nanorana_ventripunctata,
+		70	Nanorana_pleskei,
+		71	Nanorana_quadranus,
+		72	Nanorana_kangxianensis,
+		73	Nanorana_taihangnica,
+		74	Nanorana_yunnanensis,
+		75	Nanorana_phrynoides,
+		76	Nanorana_sichuanensis,
+		77	Nanorana_aenea,
+		78	Nanorana_unculuanus,
+		79	Quasipaa_boulengeri,
+		80	Quasipaa_robertingeri,
+		81	Quasipaa_fasciculispina,
+		82	Quasipaa_verrucospinosa,
+		83	Quasipaa_delacouri,
+		84	Quasipaa_yei,
+		85	Quasipaa_shini,
+		86	Quasipaa_exilispinosa,
+		87	Quasipaa_spinosa,
+		88	Quasipaa_jiulongensis,
+		89	Chrysopaa_sternosignata,
+		90	Limnonectes_tweediei,
+		91	Limnonectes_microdiscus,
+		92	Limnonectes_dammermani,
+		93	Limnonectes_kadarsani,
+		94	Limnonectes_lauhachindai,
+		95	Limnonectes_savan,
+		96	Limnonectes_dabanus,
+		97	Limnonectes_gyldenstolpei,
+		98	Limnonectes_hascheanus,
+		99	Limnonectes_limborgi,
+		100	Limnonectes_macrognathus,
+		101	Limnonectes_plicatellus,
+		102	Limnonectes_pseudodoriae,
+		103	Limnonectes_doriae,
+		104	Limnonectes_nitidus,
+		105	Limnonectes_coffeatus,
+		106	Limnonectes_kohchangae,
+		107	Limnonectes_sisikdagu,
+		108	Limnonectes_kuhlii,
+		109	Limnonectes_kong,
+		110	Limnonectes_asperatus,
+		111	Limnonectes_hikidai,
+		112	Limnonectes_khasianus,
+		113	Limnonectes_cintalubang,
+		114	Limnonectes_longchuanensis,
+		115	Limnonectes_taylori,
+		116	Limnonectes_megastomias,
+		117	Limnonectes_isanensis,
+		118	Limnonectes_nguyenorum,
+		119	Limnonectes_jarujini,
+		120	Limnonectes_namiyei,
+		121	Limnonectes_fujianensis,
+		122	Limnonectes_bannaensis,
+		123	Limnonectes_utara,
+		124	Limnonectes_finchi,
+		125	Limnonectes_parvus,
+		126	Limnonectes_palavanensis,
+		127	Limnonectes_leytensis,
+		128	Limnonectes_acanthi,
+		129	Limnonectes_microtympanum,
+		130	Limnonectes_arathooni,
+		131	Limnonectes_magnus,
+		132	Limnonectes_diuatus,
+		133	Limnonectes_woodworthi,
+		134	Limnonectes_visayanus,
+		135	Limnonectes_macrocephalus,
+		136	Limnonectes_modestus,
+		137	Limnonectes_heinrichi,
+		138	Limnonectes_larvaepartus,
+		139	Limnonectes_paramacrodon,
+		140	Limnonectes_macrodon,
+		141	Limnonectes_shompenorum,
+		142	Limnonectes_ingeri,
+		143	Limnonectes_malesianus,
+		144	Limnonectes_blythii,
+		145	Limnonectes_ibanorum,
+		146	Limnonectes_poilani,
+		147	Limnonectes_grunniens,
+		148	Limnonectes_leporinus,
+		149	Limnonectes_fragilis,
+		150	Limnonectes_fastigatus,
+		151	Limnonectes_kiziriani
+	;
+	TREE * UNTITLED = [&R] (((((((((((98:14.622522,99:14.622522):0.989961,(100:4.197025,101:4.197025):11.415458):2.3098,((103:6.254001,104:6.254001):10.141429,102:16.39543):1.526852):1.302083,(105:16.304527,106:16.304527):2.919838):4.069959,(((95:9.001935,96:9.001935):3.068676,97:12.070612):2.216854,94:14.287466):9.006858):2.794777,(((92:2.093191,93:2.093191):15.834621,91:17.927812):5.35448,90:23.282293):2.806808):1.691038,((((((((117:6.270022,118:6.270022):0.811284,116:7.081306):2.734722,115:9.816028):1.922557,119:11.738585):2.508529,114:14.247114):4.753738,(((120:11.939332,121:11.939332):5.634663,122:17.573995):0.671695,123:18.245689):0.755162):4.091779,((((111:7.120508,112:7.120508):7.637183,113:14.757691):1.818112,(109:9.12028,110:9.12028):7.455523):4.381876,108:20.95768):2.134951):3.238274,107:26.330904):1.449235):0.768725,(((((((((((134:6.586308,135:6.586308):1.84545,133:8.431758):1.44873,(131:3.898576,132:3.898576):5.981912):1.072756,(136:10.28531,137:10.28531):0.667934):0.913612,138:11.866856):0.798521,(129:10.581253,130:10.581253):2.084124):1.130525,128:13.795903):2.006649,127:15.802552):7.058854,((((((142:6.891076,143:6.891076):8.3854,144:15.276477):1.676361,(140:10.282499,141:10.282499):6.670339):0.816499,139:17.769336):2.182042,(145:18.863645,146:18.863645):1.087734):1.0346,(147:18.719679,148:18.719679):2.2663):1.875427):0.872619,((125:11.807572,126:11.807572):2.899304,124:14.706876):9.027149):3.425721,((150:10.732311,151:10.732311):10.64685,149:21.379161):5.780585):1.389118):10.680329,((((((((66:4.560923,67:4.560923):2.542056,65:7.102978):0.073491,64:7.17647):0.79261,((62:1.509777,63:1.509777):1.620354,61:3.13013):4.83895):1.536835,((((59:1.673136,60:1.673136):0.581792,58:2.254928):1.505364,57:3.760292):3.040511,(55:5.311036,56:5.311036):1.489768):2.705112):4.1308,((69:7.083792,70:7.083792):2.463239,68:9.547031):4.089685):1.255806,((((74:3.902611,75:3.902611):1.38732,76:5.289931):7.130492,(77:7.720466,78:7.720466):4.699957):1.616705,((72:5.444912,73:5.444912):5.694102,71:11.139014):2.898114):0.855393):4.190088,(((((82:2.876662,83:2.876662):5.86265,81:8.739312):1.769476,(79:2.56578,80:2.56578):7.943008):4.621136,((((86:3.878731,87:3.878731):5.296527,88:9.175258):3.656874,85:12.832132):0.991564,84:13.823696):1.306228):2.792535,89:17.922459):1.160151):20.146583):2.957191,((((((((((26:0.000482,27:0.000482):2.402838,25:2.40332):8.027752,((29:2.585364,30:2.585364):2.176778,28:4.762142):5.66893):2.623553,((21:2.940877,22:2.940877):2.469338,(23:2.018064,24:2.018064):3.39215):7.64441):1.137752,(((31:4.544341,32:4.544341):1.068559,33:5.6129):7.096863,(34:3.67514,35:3.67514):9.034623):1.482613):3.695081,(((((38:5.856604,39:5.856604):1.718032,(40:5.812493,41:5.812493):1.762143):1.014941,37:8.589577):5.582114,36:14.17169):2.473481,(42:7.508552,43:7.508552):9.136619):1.242287):4.503029,((18:11.117179,19:11.117179):3.859027,20:14.976206):7.41428):6.962953,(((13:9.912996,14:9.912996):4.530237,15:14.443234):1.132992,(16:12.98952,17:12.98952):2.586705):13.777214):1.736731,(((((51:5.118854,52:5.118854):3.33278,(53:1.21543,54:1.21543):7.236204):6.529817,50:14.981452):3.361293,((48:7.058056,49:7.058056):2.538166,47:9.596222):8.746522):6.552727,((45:5.232035,46:5.232035):9.87417,44:15.106206):9.789265):6.194699):2.947336,(((((8:8.441681,9:8.441681):9.182985,10:17.624666):4.199487,7:21.824153):4.274185,(11:14.509838,12:14.509838):11.5885):3.257253,(5:1.75,6:1.75):27.605591):4.681916):8.148878):4.562651,((1:18.451136,2:18.451136):20.066389,(3:35.063274,4:35.063275):3.45425):8.23151);
+END;
