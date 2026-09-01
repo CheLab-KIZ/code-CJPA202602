@@ -1,0 +1,637 @@
+#NEXUS
+[R-package APE, Sat Jan 24 15:52:46 2026]
+
+BEGIN TAXA;
+	DIMENSIONS NTAX = 312;
+	TAXLABELS
+		Buergeria_otai
+		Buergeria_japonica
+		Buergeria_oxycephala
+		Buergeria_buergeri
+		Buergeria_robusta
+		Philautus_nepenthophilus
+		Philautus_macroscelis
+		Philautus_everetti
+		Philautus_surdus
+		Philautus_acutirostris
+		Philautus_worcesteri
+		Philautus_nephophilus
+		Philautus_amoenus
+		Philautus_mjobergi
+		Philautus_juliandringi
+		Philautus_umbra
+		Philautus_kakipanjang
+		Philautus_larutensis
+		Philautus_petersi
+		Philautus_refugii
+		Philautus_disgregus
+		Philautus_davidlabangi
+		Philautus_aurifasciatus
+		Philautus_abditus
+		Philautus_vermiculatus
+		Philautus_bunitus
+		Philautus_kerangae
+		Philautus_aurantium
+		Philautus_acutus
+		Philautus_cornutus
+		Philautus_thamyridion
+		Philautus_amabilis
+		Philautus_polymorphus
+		Philautus_ventrimaculatus
+		Philautus_tectus
+		Philautus_ingeri
+		Philautus_hosii
+		Nasutixalus_medogensis
+		Nasutixalus_yingjiangensis
+		Nasutixalus_jerdonii
+		Kurixalus_yangi
+		Kurixalus_verrucosus
+		Kurixalus_naso
+		Kurixalus_odontotarsus
+		Kurixalus_baliogaster
+		Kurixalus_bisacculus
+		Kurixalus_motokawai
+		Kurixalus_viridescens
+		Kurixalus_banaensis
+		Kurixalus_wangi
+		Kurixalus_berylliniris
+		Kurixalus_eiffingeri
+		Kurixalus_lenquanensis
+		Kurixalus_raoi
+		Kurixalus_idiootocus
+		Kurixalus_gracilloides
+		Kurixalus_absconditus
+		Kurixalus_chaseni
+		Kurixalus_appendiculatus
+		Mercurana_myristicapalustris
+		Pseudophilautus_frankenbergi
+		Pseudophilautus_mooreorum
+		Pseudophilautus_femoralis
+		Pseudophilautus_poppiae
+		Pseudophilautus_bambaradeniyai
+		Pseudophilautus_popularis
+		Pseudophilautus_alto
+		Pseudophilautus_stuarti
+		Pseudophilautus_lunatus
+		Pseudophilautus_procax
+		Pseudophilautus_abundus
+		Pseudophilautus_sarasinorum
+		Pseudophilautus_viridis
+		Pseudophilautus_cavirostris
+		Pseudophilautus_hallidayi
+		Pseudophilautus_schmarda
+		Pseudophilautus_dilmah
+		Pseudophilautus_hankeni
+		Pseudophilautus_stellatus
+		Pseudophilautus_caeruleus
+		Pseudophilautus_hoipolloi
+		Pseudophilautus_pleurotaenia
+		Pseudophilautus_hoffmanni
+		Pseudophilautus_asankai
+		Pseudophilautus_ocularis
+		Pseudophilautus_tanu
+		Pseudophilautus_decoris
+		Pseudophilautus_mittermeieri
+		Pseudophilautus_singu
+		Pseudophilautus_semiruber
+		Pseudophilautus_schneideri
+		Pseudophilautus_simba
+		Pseudophilautus_folicola
+		Pseudophilautus_kani
+		Pseudophilautus_amboli
+		Pseudophilautus_leucorhinus
+		Pseudophilautus_wynaadensis
+		Pseudophilautus_regius
+		Pseudophilautus_zorro
+		Pseudophilautus_cuspis
+		Pseudophilautus_silvaticus
+		Pseudophilautus_rus
+		Pseudophilautus_limbus
+		Pseudophilautus_stictomerus
+		Pseudophilautus_silus
+		Pseudophilautus_fulvus
+		Pseudophilautus_papillosus
+		Pseudophilautus_reticulatus
+		Pseudophilautus_sordidus
+		Pseudophilautus_microtympanum
+		Pseudophilautus_steineri
+		Raorchestes_chotta
+		Raorchestes_nerostagona
+		Raorchestes_bobingeri
+		Raorchestes_akroparallagi
+		Raorchestes_jayarami
+		Raorchestes_glandulosus
+		Raorchestes_johnceei
+		Raorchestes_archeos
+		Raorchestes_graminirupes
+		Raorchestes_crustai
+		Raorchestes_uthamani
+		Raorchestes_manohari
+		Raorchestes_ochlandrae
+		Raorchestes_chalazodes
+		Raorchestes_flaviocularis
+		Raorchestes_resplendens
+		Raorchestes_dubois
+		Raorchestes_beddomii
+		Raorchestes_theuerkaufi
+		Raorchestes_munnarensis
+		Raorchestes_agasthyaensis
+		Raorchestes_kadalarensis
+		Raorchestes_travancoricus
+		Raorchestes_luteolus
+		Raorchestes_sushili
+		Raorchestes_kaikatti
+		Raorchestes_kakachi
+		Raorchestes_anili
+		Raorchestes_ponmudi
+		Raorchestes_flaviventris
+		Raorchestes_indigo
+		Raorchestes_ghatei
+		Raorchestes_tuberohumerus
+		Raorchestes_bombayensis
+		Raorchestes_parvulus
+		Raorchestes_menglaensis
+		Raorchestes_annandalii
+		Raorchestes_rezakhani
+		Raorchestes_shillongensis
+		Raorchestes_dulongensis
+		Raorchestes_longchuanensis
+		Raorchestes_signatus
+		Raorchestes_tinniens
+		Raorchestes_primarrumpfi
+		Raorchestes_chromasynchysi
+		Raorchestes_ravii
+		Raorchestes_aureus
+		Raorchestes_griet
+		Raorchestes_coonoorensis
+		Raorchestes_charius
+		Raorchestes_marki
+		Beddomixalus_bijui
+		Ghatixalus_variabilis
+		Ghatixalus_asterops
+		Polypedates_otilophus
+		Polypedates_cruciger
+		Polypedates_pseudocruciger
+		Polypedates_maculatus
+		Polypedates_discantus
+		Polypedates_taeniatus
+		Polypedates_macrotis
+		Polypedates_mutus
+		Polypedates_braueri
+		Polypedates_impresus
+		Polypedates_teraiensis
+		Polypedates_leucomystax
+		Polypedates_megacephalus
+		Polypedates_colletti
+		Taruga_eques
+		Taruga_fastigo
+		Taruga_longinasus
+		Feihyla_kajau
+		Gracixalus_medogensis
+		Feihyla_vittata
+		Feihyla_hansenae
+		Feihyla_palpebralis
+		Leptomantis_angulirostris
+		Leptomantis_penanorum
+		Leptomantis_bimaculatus
+		Leptomantis_belalongensis
+		Leptomantis_gauni
+		Leptomantis_gadingensis
+		Leptomantis_fasciatus
+		Leptomantis_harrissoni
+		Leptomantis_rufipes
+		Leptomantis_cyanopunctatus
+		Rhacophorus_georgii
+		Rhacophorus_edentulus
+		Rhacophorus_monticola
+		Zhangixalus_achantharrhena
+		Zhangixalus_dulitensis
+		Zhangixalus_prominanus
+		Rhacophorus_vampyrus
+		Zhangixalus_dennysi
+		Zhangixalus_arvalis
+		Zhangixalus_feae
+		Zhangixalus_pachyproctus
+		Zhangixalus_suffry
+		Zhangixalus_smaragdinus
+		Zhangixalus_chenfui
+		Zhangixalus_jodiae
+		Zhangixalus_pinglongensis
+		Zhangixalus_yaoshanensis
+		Zhangixalus_dorsoviridis
+		Zhangixalus_nigropunctatus
+		Zhangixalus_arboreus
+		Zhangixalus_schlegelii
+		Zhangixalus_aurantiventris
+		Zhangixalus_taipeianus
+		Zhangixalus_burmanus
+		Zhangixalus_lishuiensis
+		Zhangixalus_omeimontis
+		Zhangixalus_duboisi
+		Zhangixalus_franki
+		Zhangixalus_prasinatus
+		Zhangixalus_puerensis
+		Zhangixalus_hui
+		Zhangixalus_dugritei
+		Zhangixalus_hongchibaensis
+		Zhangixalus_minimus
+		Zhangixalus_wui
+		Zhangixalus_hungfuensis
+		Zhangixalus_moltrechti
+		Zhangixalus_owstoni
+		Rhacophorus_helenae
+		Rhacophorus_kio
+		Rhacophorus_rhodopus
+		Rhacophorus_bipunctatus
+		Rhacophorus_borneensis
+		Rhacophorus_reinwardtii
+		Rhacophorus_baluensis
+		Rhacophorus_exechopygus
+		Rhacophorus_annamensis
+		Rhacophorus_laoshan
+		Rhacophorus_spelaeus
+		Rhacophorus_orlovi
+		Rhacophorus_tuberculatus
+		Rhacophorus_calcaneus
+		Rhacophorus_robertingeri
+		Rhacophorus_nigropalmatus
+		Rhacophorus_modestus
+		Rhacophorus_barisani
+		Rhacophorus_poecilonotus
+		Rhacophorus_catamitus
+		Rhacophorus_margaritifer
+		Rhacophorus_bengkuluensis
+		Rhacophorus_translineatus
+		Rhacophorus_lateralis
+		Rhacophorus_pardalis
+		Rhacophorus_pseudomalabaricus
+		Rhacophorus_malabaricus
+		Chiromantis_xerampelina
+		Chiromantis_petersii
+		Chiromantis_rufescens
+		Gracixalus_seesom
+		Gracixalus_gracilipes
+		Gracixalus_quyeti
+		Gracixalus_supercornutus
+		Gracixalus_quangi
+		Gracixalus_trieng
+		Gracixalus_jinxiuensis
+		Gracixalus_yunnanensis
+		Gracixalus_nonggangensis
+		Gracixalus_tianlinensis
+		Gracixalus_ziegleri
+		Gracixalus_carinensis
+		Gracixalus_lumarius
+		Nyctixalus_margaritifer
+		Nyctixalus_pictus
+		Theloderma_horridum
+		Theloderma_vietnamense
+		Theloderma_stellatum
+		Theloderma_moloch
+		Theloderma_ryabovi
+		Theloderma_phrynoderma
+		Theloderma_pyaukkya
+		Theloderma_baibungense
+		Theloderma_petilum
+		Theloderma_albopunctatum
+		Theloderma_asperum
+		Theloderma_licin
+		Theloderma_bicolor
+		Theloderma_khoii
+		Theloderma_corticale
+		Theloderma_hekouense
+		Theloderma_rhododiscus
+		Theloderma_palliatum
+		Theloderma_auratum
+		Theloderma_laeve
+		Theloderma_truongsonense
+		Theloderma_annae
+		Theloderma_nebulosum
+		Theloderma_lateriticum
+		Theloderma_lacustrinum
+		Theloderma_gordoni
+		Theloderma_leporosum
+		Liuixalus_calcarius
+		Liuixalus_feii
+		Liuixalus_ocellatus
+		Liuixalus_romeri
+		Liuixalus_hainanus
+	;
+END;
+BEGIN TREES;
+	TRANSLATE
+		1	Buergeria_otai,
+		2	Buergeria_japonica,
+		3	Buergeria_oxycephala,
+		4	Buergeria_buergeri,
+		5	Buergeria_robusta,
+		6	Philautus_nepenthophilus,
+		7	Philautus_macroscelis,
+		8	Philautus_everetti,
+		9	Philautus_surdus,
+		10	Philautus_acutirostris,
+		11	Philautus_worcesteri,
+		12	Philautus_nephophilus,
+		13	Philautus_amoenus,
+		14	Philautus_mjobergi,
+		15	Philautus_juliandringi,
+		16	Philautus_umbra,
+		17	Philautus_kakipanjang,
+		18	Philautus_larutensis,
+		19	Philautus_petersi,
+		20	Philautus_refugii,
+		21	Philautus_disgregus,
+		22	Philautus_davidlabangi,
+		23	Philautus_aurifasciatus,
+		24	Philautus_abditus,
+		25	Philautus_vermiculatus,
+		26	Philautus_bunitus,
+		27	Philautus_kerangae,
+		28	Philautus_aurantium,
+		29	Philautus_acutus,
+		30	Philautus_cornutus,
+		31	Philautus_thamyridion,
+		32	Philautus_amabilis,
+		33	Philautus_polymorphus,
+		34	Philautus_ventrimaculatus,
+		35	Philautus_tectus,
+		36	Philautus_ingeri,
+		37	Philautus_hosii,
+		38	Nasutixalus_medogensis,
+		39	Nasutixalus_yingjiangensis,
+		40	Nasutixalus_jerdonii,
+		41	Kurixalus_yangi,
+		42	Kurixalus_verrucosus,
+		43	Kurixalus_naso,
+		44	Kurixalus_odontotarsus,
+		45	Kurixalus_baliogaster,
+		46	Kurixalus_bisacculus,
+		47	Kurixalus_motokawai,
+		48	Kurixalus_viridescens,
+		49	Kurixalus_banaensis,
+		50	Kurixalus_wangi,
+		51	Kurixalus_berylliniris,
+		52	Kurixalus_eiffingeri,
+		53	Kurixalus_lenquanensis,
+		54	Kurixalus_raoi,
+		55	Kurixalus_idiootocus,
+		56	Kurixalus_gracilloides,
+		57	Kurixalus_absconditus,
+		58	Kurixalus_chaseni,
+		59	Kurixalus_appendiculatus,
+		60	Mercurana_myristicapalustris,
+		61	Pseudophilautus_frankenbergi,
+		62	Pseudophilautus_mooreorum,
+		63	Pseudophilautus_femoralis,
+		64	Pseudophilautus_poppiae,
+		65	Pseudophilautus_bambaradeniyai,
+		66	Pseudophilautus_popularis,
+		67	Pseudophilautus_alto,
+		68	Pseudophilautus_stuarti,
+		69	Pseudophilautus_lunatus,
+		70	Pseudophilautus_procax,
+		71	Pseudophilautus_abundus,
+		72	Pseudophilautus_sarasinorum,
+		73	Pseudophilautus_viridis,
+		74	Pseudophilautus_cavirostris,
+		75	Pseudophilautus_hallidayi,
+		76	Pseudophilautus_schmarda,
+		77	Pseudophilautus_dilmah,
+		78	Pseudophilautus_hankeni,
+		79	Pseudophilautus_stellatus,
+		80	Pseudophilautus_caeruleus,
+		81	Pseudophilautus_hoipolloi,
+		82	Pseudophilautus_pleurotaenia,
+		83	Pseudophilautus_hoffmanni,
+		84	Pseudophilautus_asankai,
+		85	Pseudophilautus_ocularis,
+		86	Pseudophilautus_tanu,
+		87	Pseudophilautus_decoris,
+		88	Pseudophilautus_mittermeieri,
+		89	Pseudophilautus_singu,
+		90	Pseudophilautus_semiruber,
+		91	Pseudophilautus_schneideri,
+		92	Pseudophilautus_simba,
+		93	Pseudophilautus_folicola,
+		94	Pseudophilautus_kani,
+		95	Pseudophilautus_amboli,
+		96	Pseudophilautus_leucorhinus,
+		97	Pseudophilautus_wynaadensis,
+		98	Pseudophilautus_regius,
+		99	Pseudophilautus_zorro,
+		100	Pseudophilautus_cuspis,
+		101	Pseudophilautus_silvaticus,
+		102	Pseudophilautus_rus,
+		103	Pseudophilautus_limbus,
+		104	Pseudophilautus_stictomerus,
+		105	Pseudophilautus_silus,
+		106	Pseudophilautus_fulvus,
+		107	Pseudophilautus_papillosus,
+		108	Pseudophilautus_reticulatus,
+		109	Pseudophilautus_sordidus,
+		110	Pseudophilautus_microtympanum,
+		111	Pseudophilautus_steineri,
+		112	Raorchestes_chotta,
+		113	Raorchestes_nerostagona,
+		114	Raorchestes_bobingeri,
+		115	Raorchestes_akroparallagi,
+		116	Raorchestes_jayarami,
+		117	Raorchestes_glandulosus,
+		118	Raorchestes_johnceei,
+		119	Raorchestes_archeos,
+		120	Raorchestes_graminirupes,
+		121	Raorchestes_crustai,
+		122	Raorchestes_uthamani,
+		123	Raorchestes_manohari,
+		124	Raorchestes_ochlandrae,
+		125	Raorchestes_chalazodes,
+		126	Raorchestes_flaviocularis,
+		127	Raorchestes_resplendens,
+		128	Raorchestes_dubois,
+		129	Raorchestes_beddomii,
+		130	Raorchestes_theuerkaufi,
+		131	Raorchestes_munnarensis,
+		132	Raorchestes_agasthyaensis,
+		133	Raorchestes_kadalarensis,
+		134	Raorchestes_travancoricus,
+		135	Raorchestes_luteolus,
+		136	Raorchestes_sushili,
+		137	Raorchestes_kaikatti,
+		138	Raorchestes_kakachi,
+		139	Raorchestes_anili,
+		140	Raorchestes_ponmudi,
+		141	Raorchestes_flaviventris,
+		142	Raorchestes_indigo,
+		143	Raorchestes_ghatei,
+		144	Raorchestes_tuberohumerus,
+		145	Raorchestes_bombayensis,
+		146	Raorchestes_parvulus,
+		147	Raorchestes_menglaensis,
+		148	Raorchestes_annandalii,
+		149	Raorchestes_rezakhani,
+		150	Raorchestes_shillongensis,
+		151	Raorchestes_dulongensis,
+		152	Raorchestes_longchuanensis,
+		153	Raorchestes_signatus,
+		154	Raorchestes_tinniens,
+		155	Raorchestes_primarrumpfi,
+		156	Raorchestes_chromasynchysi,
+		157	Raorchestes_ravii,
+		158	Raorchestes_aureus,
+		159	Raorchestes_griet,
+		160	Raorchestes_coonoorensis,
+		161	Raorchestes_charius,
+		162	Raorchestes_marki,
+		163	Beddomixalus_bijui,
+		164	Ghatixalus_variabilis,
+		165	Ghatixalus_asterops,
+		166	Polypedates_otilophus,
+		167	Polypedates_cruciger,
+		168	Polypedates_pseudocruciger,
+		169	Polypedates_maculatus,
+		170	Polypedates_discantus,
+		171	Polypedates_taeniatus,
+		172	Polypedates_macrotis,
+		173	Polypedates_mutus,
+		174	Polypedates_braueri,
+		175	Polypedates_impresus,
+		176	Polypedates_teraiensis,
+		177	Polypedates_leucomystax,
+		178	Polypedates_megacephalus,
+		179	Polypedates_colletti,
+		180	Taruga_eques,
+		181	Taruga_fastigo,
+		182	Taruga_longinasus,
+		183	Feihyla_kajau,
+		184	Gracixalus_medogensis,
+		185	Feihyla_vittata,
+		186	Feihyla_hansenae,
+		187	Feihyla_palpebralis,
+		188	Leptomantis_angulirostris,
+		189	Leptomantis_penanorum,
+		190	Leptomantis_bimaculatus,
+		191	Leptomantis_belalongensis,
+		192	Leptomantis_gauni,
+		193	Leptomantis_gadingensis,
+		194	Leptomantis_fasciatus,
+		195	Leptomantis_harrissoni,
+		196	Leptomantis_rufipes,
+		197	Leptomantis_cyanopunctatus,
+		198	Rhacophorus_georgii,
+		199	Rhacophorus_edentulus,
+		200	Rhacophorus_monticola,
+		201	Zhangixalus_achantharrhena,
+		202	Zhangixalus_dulitensis,
+		203	Zhangixalus_prominanus,
+		204	Rhacophorus_vampyrus,
+		205	Zhangixalus_dennysi,
+		206	Zhangixalus_arvalis,
+		207	Zhangixalus_feae,
+		208	Zhangixalus_pachyproctus,
+		209	Zhangixalus_suffry,
+		210	Zhangixalus_smaragdinus,
+		211	Zhangixalus_chenfui,
+		212	Zhangixalus_jodiae,
+		213	Zhangixalus_pinglongensis,
+		214	Zhangixalus_yaoshanensis,
+		215	Zhangixalus_dorsoviridis,
+		216	Zhangixalus_nigropunctatus,
+		217	Zhangixalus_arboreus,
+		218	Zhangixalus_schlegelii,
+		219	Zhangixalus_aurantiventris,
+		220	Zhangixalus_taipeianus,
+		221	Zhangixalus_burmanus,
+		222	Zhangixalus_lishuiensis,
+		223	Zhangixalus_omeimontis,
+		224	Zhangixalus_duboisi,
+		225	Zhangixalus_franki,
+		226	Zhangixalus_prasinatus,
+		227	Zhangixalus_puerensis,
+		228	Zhangixalus_hui,
+		229	Zhangixalus_dugritei,
+		230	Zhangixalus_hongchibaensis,
+		231	Zhangixalus_minimus,
+		232	Zhangixalus_wui,
+		233	Zhangixalus_hungfuensis,
+		234	Zhangixalus_moltrechti,
+		235	Zhangixalus_owstoni,
+		236	Rhacophorus_helenae,
+		237	Rhacophorus_kio,
+		238	Rhacophorus_rhodopus,
+		239	Rhacophorus_bipunctatus,
+		240	Rhacophorus_borneensis,
+		241	Rhacophorus_reinwardtii,
+		242	Rhacophorus_baluensis,
+		243	Rhacophorus_exechopygus,
+		244	Rhacophorus_annamensis,
+		245	Rhacophorus_laoshan,
+		246	Rhacophorus_spelaeus,
+		247	Rhacophorus_orlovi,
+		248	Rhacophorus_tuberculatus,
+		249	Rhacophorus_calcaneus,
+		250	Rhacophorus_robertingeri,
+		251	Rhacophorus_nigropalmatus,
+		252	Rhacophorus_modestus,
+		253	Rhacophorus_barisani,
+		254	Rhacophorus_poecilonotus,
+		255	Rhacophorus_catamitus,
+		256	Rhacophorus_margaritifer,
+		257	Rhacophorus_bengkuluensis,
+		258	Rhacophorus_translineatus,
+		259	Rhacophorus_lateralis,
+		260	Rhacophorus_pardalis,
+		261	Rhacophorus_pseudomalabaricus,
+		262	Rhacophorus_malabaricus,
+		263	Chiromantis_xerampelina,
+		264	Chiromantis_petersii,
+		265	Chiromantis_rufescens,
+		266	Gracixalus_seesom,
+		267	Gracixalus_gracilipes,
+		268	Gracixalus_quyeti,
+		269	Gracixalus_supercornutus,
+		270	Gracixalus_quangi,
+		271	Gracixalus_trieng,
+		272	Gracixalus_jinxiuensis,
+		273	Gracixalus_yunnanensis,
+		274	Gracixalus_nonggangensis,
+		275	Gracixalus_tianlinensis,
+		276	Gracixalus_ziegleri,
+		277	Gracixalus_carinensis,
+		278	Gracixalus_lumarius,
+		279	Nyctixalus_margaritifer,
+		280	Nyctixalus_pictus,
+		281	Theloderma_horridum,
+		282	Theloderma_vietnamense,
+		283	Theloderma_stellatum,
+		284	Theloderma_moloch,
+		285	Theloderma_ryabovi,
+		286	Theloderma_phrynoderma,
+		287	Theloderma_pyaukkya,
+		288	Theloderma_baibungense,
+		289	Theloderma_petilum,
+		290	Theloderma_albopunctatum,
+		291	Theloderma_asperum,
+		292	Theloderma_licin,
+		293	Theloderma_bicolor,
+		294	Theloderma_khoii,
+		295	Theloderma_corticale,
+		296	Theloderma_hekouense,
+		297	Theloderma_rhododiscus,
+		298	Theloderma_palliatum,
+		299	Theloderma_auratum,
+		300	Theloderma_laeve,
+		301	Theloderma_truongsonense,
+		302	Theloderma_annae,
+		303	Theloderma_nebulosum,
+		304	Theloderma_lateriticum,
+		305	Theloderma_lacustrinum,
+		306	Theloderma_gordoni,
+		307	Theloderma_leporosum,
+		308	Liuixalus_calcarius,
+		309	Liuixalus_feii,
+		310	Liuixalus_ocellatus,
+		311	Liuixalus_romeri,
+		312	Liuixalus_hainanus
+	;
+	TREE * UNTITLED = [&R] (((((((((((((((((((((95:0.899421,96:0.899421):2.461418,97:3.360838):1.990265,94:5.351103):0.355849,98:5.706953):3.376017,93:9.082969):2.084379,((((101:4.290031,102:4.290031):1.125078,103:5.415109):2.826937,104:8.242046):1.577524,(99:3.465964,100:3.465964):6.353605):1.347779):0.682003,((90:2.444854,91:2.444854):3.876092,92:6.320945):5.528406):1.115612,(((((81:1.736337,82:1.736337):4.412828,(83:1.605273,84:1.605273):4.543893):1.957065,85:8.106231):2.001554,80:10.107785):0.801971,(((87:1.743806,88:1.743806):5.238925,89:6.982732):3.420252,86:10.402984):0.506771):2.055208):0.619283,(((105:2.055688,106:2.055688):2.491294,(107:1.208324,108:1.208324):3.338658):3.658433,((109:2.999068,110:2.999068):1.194567,111:4.193636):4.011779):5.378831):0.290967,((((((((70:0.551624,71:0.551624):3.480459,72:4.032083):2.709002,69:6.741084):1.196541,((66:5.646595,67:5.646595):1.020324,68:6.666919):1.270707):0.524067,(((74:4.207844,75:4.207844):2.024013,73:6.231857):0.969796,((77:1.649282,78:1.649282):1.183579,76:2.832861):4.368792):1.26004):1.10727,65:9.568963):0.755267,79:10.32423):0.254167,(((63:1.650233,64:1.650233):2.688596,62:4.338828):2.284488,61:6.623317):3.95508):3.296816):7.099091,60:20.974304):1.265853,((((((((124:2.192705,125:2.192705):0.440646,126:2.633351):5.624633,(122:2.385731,123:2.385731):5.872253):2.398873,((((129:3.579762,130:3.579762):3.95694,131:7.536702):0.13178,128:7.668481):0.831806,127:8.500287):2.156569):1.644321,(((132:3.810701,133:3.810701):5.952204,(134:2.965781,135:2.965781):6.797124):1.499921,(((137:5.16958,138:5.16958):1.300902,136:6.470482):2.644879,139:9.115361):2.147465):1.038351):4.755456,((((114:7.439174,115:7.439174):2.637082,(116:7.852302,117:7.852302):2.223954):3.806182,(((119:7.97827,120:7.97827):1.610197,118:9.588467):2.829325,121:12.417793):1.464645):2.070599,113:15.953038):1.103596):0.931532,112:17.988165):2.450419,(((((((((148:5.797393,149:5.797393):2.411128,150:8.208521):0.159132,(146:6.123766,147:6.123766):2.243887):0.360435,151:8.728088):0.144915,152:8.873003):0.983807,((144:4.970229,145:4.970229):2.86229,143:7.832519):2.024291):2.262711,142:12.11952):1.125547,(140:5.680588,141:5.680588):7.56448):2.304781,(((((154:2.346055,155:2.346055):3.986274,153:6.332329):1.732348,(156:2.573387,157:2.573387):5.491291):0.88836,158:8.953038):3.663059,(((160:7.442456,161:7.442456):0.308387,159:7.750843):3.581129,162:11.331973):1.284125):2.933751):4.888736):1.801573):1.037209,163:23.277366):1.594301,((((((41:0.265393,42:0.265393):2.07731,43:2.342703):7.912621,((45:3.34778,46:3.34778):3.008508,44:6.356287):3.899037):3.99579,((48:7.662786,49:7.662786):1.632179,47:9.294965):4.956149):1.53834,((((54:2.800391,55:2.800392):1.289327,53:4.089719):2.668958,56:6.758677):0.000575,((50:4.249524,51:4.249524):0.717285,52:4.966809):1.792443):9.030203):0.883975,((58:2.322614,59:2.322614):10.221473,57:12.544087):4.129342):8.198238):0.838403,((39:9.454918,40:9.454918):3.144607,38:12.599525):13.110545):0.812342,(((((((((((15:8.740608,16:8.740608):0.881632,14:9.62224):1.34892,(12:4.811795,13:4.811795):6.159365):3.440668,17:14.411828):1.026453,((18:5.779873,19:5.779873):8.146218,20:13.926091):1.51219):0.756136,((10:2.772405,11:2.772405):4.318123,9:7.090528):9.103888):2.134796,(21:5.589311,22:5.589311):12.739901):1.60466,((((26:2.076214,27:2.076214):6.716392,(28:4.794775,29:4.794775):3.997831):3.184709,(24:6.995314,25:6.995314):4.982):6.694548,23:18.671863):1.262009):1.226518,((7:0.641529,8:0.641529):11.47454,6:12.11607):9.04432):0.574448,(((((32:4.790578,33:4.790578):2.748206,31:7.538784):1.495187,34:9.033971):1.118688,30:10.15266):8.954416,35:19.107076):2.627762):1.193691,(36:13.414335,37:13.414335):9.514194):3.593883):1.122354,(((((((((((((((((((232:1.840766,233:1.840766):1.087518,231:2.928284):0.355289,230:3.283573):1.528895,(228:0.602668,229:0.602668):4.2098):0.980333,227:5.792802):1.116143,226:6.908945):0.720002,(((223:1.49442,224:1.49442):2.123929,225:3.618348):1.239322,(221:3.967137,222:3.967137):0.890534):2.771277):0.531573,220:8.16052):0.349752,219:8.510272):0.00052,(217:6.894889,218:6.894889):1.615903):1.101473,(234:3.070813,235:3.070813):6.541452):2.930898,(((((213:2.924875,214:2.924875):0.795109,215:3.719983):0.405015,212:4.124998):3.929808,216:8.054806):1.826581,211:9.881388):2.661775):2.719206,((((209:1.458072,210:1.458072):7.590731,208:9.048803):1.823968,207:10.872771):2.964867,206:13.837638):1.424731):1.554336,(204:15.178454,205:15.178454):1.638251):3.089744,((202:4.452137,203:4.452137):4.417314,201:8.869451):11.036998):2.690531,(((((((((246:3.395937,247:3.395937):4.729431,248:8.125368):2.097958,245:10.223326):2.333327,(249:0.447429,250:0.447429):12.109224):1.928147,((243:6.418944,244:6.418944):7.302877,242:13.721821):0.762979):0.901483,251:15.386283):0.463768,(((253:2.692216,254:2.692216):3.851473,252:6.543689):6.45327,((256:5.849484,257:5.849484):2.792601,255:8.642085):4.354874):2.853092):0.558268,((((240:6.746353,241:6.746354):1.698792,239:8.445145):1.216976,238:9.662121):1.280046,(236:6.015191,237:6.015191):4.926976):5.466153):0.665884,(((259:14.053904,260:14.053904):0.940864,(261:7.278925,262:7.278925):7.715843):1.140397,258:16.135165):0.939038):5.522777):0.709441,(((((198:6.491189,199:6.491189):2.614797,200:9.105986):8.023129,197:17.129115):2.111697,((194:1.394228,195:1.394228):2.540713,196:3.934941):15.305872):1.098091,((((191:4.585591,192:4.585591):2.327568,193:6.913158):1.880567,190:8.793726):1.199236,(188:6.322486,189:6.322486):3.670475):10.345942):2.967518):1.570163,((((((((((171:9.706345,172:9.706345):0.970544,170:10.676889):0.355469,(173:8.703187,174:8.703187):2.329171):1.574441,(((176:2.672675,177:2.672675):1.672991,178:4.345667):1.337013,175:5.68268):6.924119):1.643396,((168:8.455452,169:8.455452):2.398214,167:10.853666):3.396529):2.114034,179:16.364229):3.209547,166:19.573776):1.166869,((181:3.991656,182:3.991656):1.28791,180:5.279566):15.461079):2.393462,(164:9.055845,165:9.055845):14.078262):0.848572,((((185:3.392001,186:3.392001):15.062193,184:18.454193):3.503609,187:21.957802):0.987979,183:22.945781):1.036897):0.893905):1.379696,((263:7.201792,264:7.201792):6.027206,265:13.228998):13.027282):1.388486):0.510713,(((((((276:4.462254,277:4.462254):0.001291,275:4.463545):4.557151,274:9.020695):0.685532,(272:7.335614,273:7.335614):2.370613):1.59161,271:11.297838):9.597081,278:20.894919):0.490693,((((269:5.359284,270:5.359284):3.393187,268:8.752471):0.940865,267:9.693336):2.577343,266:12.270679):9.114933):6.769867):0.359522,(((((((296:6.921026,297:6.921026):12.91349,(298:11.660464,299:11.660464):8.174052):1.321282,((293:4.757787,294:4.757787):8.645015,295:13.402802):7.752996):2.534114,((300:15.297768,301:15.297768):1.222059,(302:14.170502,303:14.170502):2.349326):7.170085):0.414146,((304:11.949188,305:11.949188):10.742454,(306:10.434891,307:10.434891):12.256751):1.412416):1.176688,((((((290:4.167395,291:4.167395):9.212879,289:13.380274):2.896654,292:16.276928):0.84904,(287:9.382844,288:9.382844):7.743124):4.443748,((284:12.892976,285:12.892976):2.391121,286:15.284098):6.285618):2.633669,((282:2.433847,283:2.433847):8.674723,281:11.10857):13.094815):1.077361):0.491019,(279:19.937793,280:19.937793):5.833971):2.743237):2.796983,(((308:2.603702,309:2.603703):0.693874,(310:2.93855,311:2.93855):0.359027):0.973882,312:4.271459):27.040525):5.439303,(((4:18.40521,5:18.40521):5.723313,3:24.128522):3.583136,(1:9.208814,2:9.208814):18.502844):9.039629);
+END;

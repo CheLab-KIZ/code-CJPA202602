@@ -1,0 +1,441 @@
+#NEXUS
+[R-package APE, Sat Jan 24 15:45:37 2026]
+
+BEGIN TAXA;
+	DIMENSIONS NTAX = 214;
+	TAXLABELS
+		Amolops_larutensis
+		Meristogenys_kinabaluensis
+		Meristogenys_jerboa
+		Meristogenys_stigmachilus
+		Meristogenys_whiteheadi
+		Meristogenys_maryatiae
+		Meristogenys_phaeomerus
+		Meristogenys_orphnocnemis
+		Meristogenys_dyscritus
+		Meristogenys_poecilus
+		Meristogenys_stenocephalus
+		Meristogenys_amoropalamus
+		Clinotarsus_penelope
+		Clinotarsus_alticola
+		Clinotarsus_curtipes
+		Sumaterana_dabulescens
+		Sumaterana_montana
+		Sumaterana_crassiovis
+		Wijayarana_melasma
+		Wijayarana_javana
+		Wijayarana_sumatrana
+		Huia_cavitympanum
+		Pelophylax_porosus
+		Pelophylax_fukienensis
+		Pelophylax_nigromaculatus
+		Pelophylax_plancyi
+		Pelophylax_lessonae
+		Pelophylax_shqipericus
+		Pelophylax_ridibundus
+		Pelophylax_epeiroticus
+		Pelophylax_cretensis
+		Pelophylax_perezi
+		Pelophylax_saharicus
+		Amolops_spinapectoralis
+		Amolops_torrentis
+		Amolops_hainanensis
+		Amolops_ricketti
+		Amolops_yunkaiensis
+		Amolops_sinensis
+		Amolops_albispinus
+		Amolops_yatseni
+		Amolops_wuyiensis
+		Amolops_daiyunensis
+		Amolops_hongkongensis
+		Amolops_teochew
+		Amolops_chayuensis
+		Amolops_beibengensis
+		Amolops_lifanensis
+		Amolops_loloensis
+		Amolops_jinjiangensis
+		Amolops_shuichengicus
+		Amolops_granulosus
+		Amolops_mantzorum
+		Amolops_tuberodepressus
+		Amolops_putaoensis
+		Amolops_aniqiaoensis
+		Amolops_monticola
+		Amolops_adicola
+		Amolops_kohimaensis
+		Amolops_bellulus
+		Amolops_deng
+		Amolops_nyingchiensis
+		Amolops_tuanjieensis
+		Amolops_akhaorum
+		Amolops_mengdingensis
+		Amolops_archotaphus
+		Amolops_daorum
+		Amolops_iriodes
+		Amolops_mengyangensis
+		Amolops_chunganensis
+		Amolops_vitreus
+		Amolops_compotrix
+		Amolops_cucae
+		Amolops_wenshanensis
+		Amolops_nepalicus
+		Amolops_viridimaculatus
+		Amolops_wangyufani
+		Amolops_medogensis
+		Amolops_cremnobatus
+		Amolops_panhai
+		Amolops_indoburmanensis
+		Amolops_marmoratus
+		Amolops_afghanus
+		Amolops_formosus
+		Odorrana_liboensis
+		Odorrana_lipuensis
+		Odorrana_absita
+		Odorrana_khalam
+		Odorrana_chapaensis
+		Odorrana_geminata
+		Odorrana_yizhangensis
+		Odorrana_lungshengensis
+		Odorrana_anlungensis
+		Odorrana_wuchuanensis
+		Odorrana_mutschmanni
+		Odorrana_mawphlangensis
+		Odorrana_kuangwuensis
+		Odorrana_margaretae
+		Odorrana_junlianensis
+		Odorrana_andersonii
+		Odorrana_jingdongensis
+		Odorrana_grahami
+		Odorrana_dulongensis
+		Odorrana_huanggangensis
+		Odorrana_tianmuii
+		Odorrana_schmackeri
+		Odorrana_kweichowensis
+		Odorrana_bacboensis
+		Odorrana_hainanensis
+		Odorrana_fengkaiensis
+		Odorrana_nanjiangensis
+		Odorrana_hejiangensis
+		Odorrana_sangzhiensis
+		Odorrana_morafkai
+		Odorrana_banaorum
+		Odorrana_hosii
+		Odorrana_aureola
+		Odorrana_graminea
+		Odorrana_livida
+		Odorrana_leporipes
+		Odorrana_chloronota
+		Odorrana_macrotympana
+		Odorrana_tiannanensis
+		Odorrana_yentuensis
+		Odorrana_nasica
+		Odorrana_versabilis
+		Odorrana_nasuta
+		Odorrana_exiliversabilis
+		Odorrana_tormota
+		Odorrana_utsunomiyaorum
+		Odorrana_swinhoana
+		Odorrana_supranarina
+		Odorrana_amamiensis
+		Odorrana_narina
+		Odorrana_splendida
+		Odorrana_ishikawae
+		Rana_sangzhiensis
+		Rana_wuyiensis
+		Rana_johnsi
+		Rana_sauteri
+		Rana_sakuraii
+		Rana_tagoi
+		Rana_luanchuanensis
+		Rana_coreana
+		Rana_amurensis
+		Rana_maoershanensis
+		Rana_ornativentris
+		Rana_chensinensis
+		Rana_kukunoris
+		Rana_huanrensis
+		Rana_pirica
+		Rana_uenoi
+		Rana_dybowskii
+		Rana_chaochiaoensis
+		Rana_dabieshanensis
+		Rana_omeimontis
+		Rana_hanluica
+		Rana_zhenhaiensis
+		Rana_culaiensis
+		Rana_longicrus
+		Rana_jiemuxiensis
+		Rana_japonica
+		Rana_tsushimensis
+		Rana_kobai
+		Rana_ulma
+		Rana_asiatica
+		Rana_iberica
+		Rana_arvalis
+		Rana_parvipalmata
+		Rana_temporaria
+		Rana_pyrenaica
+		Rana_latastei
+		Rana_italica
+		Rana_dalmatina
+		Rana_graeca
+		Rana_pseudodalmatina
+		Rana_macrocnemis
+		Rana_tavasensis
+		Babina_holsti
+		Babina_subaspera
+		Nidirana_occidentalis
+		Nidirana_pleuraden
+		Nidirana_chapaensis
+		Nidirana_daunchina
+		Nidirana_yeae
+		Nidirana_leishanensis
+		Nidirana_hainanensis
+		Nidirana_okinavana
+		Nidirana_adenopleura
+		Nidirana_nankunensis
+		Nidirana_lini
+		Glandirana_minima
+		Glandirana_emeljanovi
+		Glandirana_rugosa
+		Glandirana_susurra
+		Glandirana_tientaiensis
+		Sanguirana_sanguinea
+		Sanguirana_mearnsi
+		Sanguirana_everetti
+		Sanguirana_luzonensis
+		Sanguirana_igorota
+		Sanguirana_tipanan
+		Sanguirana_aurantipunctata
+		Hylarana_erythraea
+		Hylarana_tytleri
+		Hylarana_macrodactyla
+		Hylarana_taipehensis
+		Hylarana_latouchii
+		Hylarana_attigua
+		Staurois_latopalmatus
+		Staurois_natator
+		Staurois_parvus
+		Staurois_tuberilinguis
+		Staurois_guttatus
+	;
+END;
+BEGIN TREES;
+	TRANSLATE
+		1	Amolops_larutensis,
+		2	Meristogenys_kinabaluensis,
+		3	Meristogenys_jerboa,
+		4	Meristogenys_stigmachilus,
+		5	Meristogenys_whiteheadi,
+		6	Meristogenys_maryatiae,
+		7	Meristogenys_phaeomerus,
+		8	Meristogenys_orphnocnemis,
+		9	Meristogenys_dyscritus,
+		10	Meristogenys_poecilus,
+		11	Meristogenys_stenocephalus,
+		12	Meristogenys_amoropalamus,
+		13	Clinotarsus_penelope,
+		14	Clinotarsus_alticola,
+		15	Clinotarsus_curtipes,
+		16	Sumaterana_dabulescens,
+		17	Sumaterana_montana,
+		18	Sumaterana_crassiovis,
+		19	Wijayarana_melasma,
+		20	Wijayarana_javana,
+		21	Wijayarana_sumatrana,
+		22	Huia_cavitympanum,
+		23	Pelophylax_porosus,
+		24	Pelophylax_fukienensis,
+		25	Pelophylax_nigromaculatus,
+		26	Pelophylax_plancyi,
+		27	Pelophylax_lessonae,
+		28	Pelophylax_shqipericus,
+		29	Pelophylax_ridibundus,
+		30	Pelophylax_epeiroticus,
+		31	Pelophylax_cretensis,
+		32	Pelophylax_perezi,
+		33	Pelophylax_saharicus,
+		34	Amolops_spinapectoralis,
+		35	Amolops_torrentis,
+		36	Amolops_hainanensis,
+		37	Amolops_ricketti,
+		38	Amolops_yunkaiensis,
+		39	Amolops_sinensis,
+		40	Amolops_albispinus,
+		41	Amolops_yatseni,
+		42	Amolops_wuyiensis,
+		43	Amolops_daiyunensis,
+		44	Amolops_hongkongensis,
+		45	Amolops_teochew,
+		46	Amolops_chayuensis,
+		47	Amolops_beibengensis,
+		48	Amolops_lifanensis,
+		49	Amolops_loloensis,
+		50	Amolops_jinjiangensis,
+		51	Amolops_shuichengicus,
+		52	Amolops_granulosus,
+		53	Amolops_mantzorum,
+		54	Amolops_tuberodepressus,
+		55	Amolops_putaoensis,
+		56	Amolops_aniqiaoensis,
+		57	Amolops_monticola,
+		58	Amolops_adicola,
+		59	Amolops_kohimaensis,
+		60	Amolops_bellulus,
+		61	Amolops_deng,
+		62	Amolops_nyingchiensis,
+		63	Amolops_tuanjieensis,
+		64	Amolops_akhaorum,
+		65	Amolops_mengdingensis,
+		66	Amolops_archotaphus,
+		67	Amolops_daorum,
+		68	Amolops_iriodes,
+		69	Amolops_mengyangensis,
+		70	Amolops_chunganensis,
+		71	Amolops_vitreus,
+		72	Amolops_compotrix,
+		73	Amolops_cucae,
+		74	Amolops_wenshanensis,
+		75	Amolops_nepalicus,
+		76	Amolops_viridimaculatus,
+		77	Amolops_wangyufani,
+		78	Amolops_medogensis,
+		79	Amolops_cremnobatus,
+		80	Amolops_panhai,
+		81	Amolops_indoburmanensis,
+		82	Amolops_marmoratus,
+		83	Amolops_afghanus,
+		84	Amolops_formosus,
+		85	Odorrana_liboensis,
+		86	Odorrana_lipuensis,
+		87	Odorrana_absita,
+		88	Odorrana_khalam,
+		89	Odorrana_chapaensis,
+		90	Odorrana_geminata,
+		91	Odorrana_yizhangensis,
+		92	Odorrana_lungshengensis,
+		93	Odorrana_anlungensis,
+		94	Odorrana_wuchuanensis,
+		95	Odorrana_mutschmanni,
+		96	Odorrana_mawphlangensis,
+		97	Odorrana_kuangwuensis,
+		98	Odorrana_margaretae,
+		99	Odorrana_junlianensis,
+		100	Odorrana_andersonii,
+		101	Odorrana_jingdongensis,
+		102	Odorrana_grahami,
+		103	Odorrana_dulongensis,
+		104	Odorrana_huanggangensis,
+		105	Odorrana_tianmuii,
+		106	Odorrana_schmackeri,
+		107	Odorrana_kweichowensis,
+		108	Odorrana_bacboensis,
+		109	Odorrana_hainanensis,
+		110	Odorrana_fengkaiensis,
+		111	Odorrana_nanjiangensis,
+		112	Odorrana_hejiangensis,
+		113	Odorrana_sangzhiensis,
+		114	Odorrana_morafkai,
+		115	Odorrana_banaorum,
+		116	Odorrana_hosii,
+		117	Odorrana_aureola,
+		118	Odorrana_graminea,
+		119	Odorrana_livida,
+		120	Odorrana_leporipes,
+		121	Odorrana_chloronota,
+		122	Odorrana_macrotympana,
+		123	Odorrana_tiannanensis,
+		124	Odorrana_yentuensis,
+		125	Odorrana_nasica,
+		126	Odorrana_versabilis,
+		127	Odorrana_nasuta,
+		128	Odorrana_exiliversabilis,
+		129	Odorrana_tormota,
+		130	Odorrana_utsunomiyaorum,
+		131	Odorrana_swinhoana,
+		132	Odorrana_supranarina,
+		133	Odorrana_amamiensis,
+		134	Odorrana_narina,
+		135	Odorrana_splendida,
+		136	Odorrana_ishikawae,
+		137	Rana_sangzhiensis,
+		138	Rana_wuyiensis,
+		139	Rana_johnsi,
+		140	Rana_sauteri,
+		141	Rana_sakuraii,
+		142	Rana_tagoi,
+		143	Rana_luanchuanensis,
+		144	Rana_coreana,
+		145	Rana_amurensis,
+		146	Rana_maoershanensis,
+		147	Rana_ornativentris,
+		148	Rana_chensinensis,
+		149	Rana_kukunoris,
+		150	Rana_huanrensis,
+		151	Rana_pirica,
+		152	Rana_uenoi,
+		153	Rana_dybowskii,
+		154	Rana_chaochiaoensis,
+		155	Rana_dabieshanensis,
+		156	Rana_omeimontis,
+		157	Rana_hanluica,
+		158	Rana_zhenhaiensis,
+		159	Rana_culaiensis,
+		160	Rana_longicrus,
+		161	Rana_jiemuxiensis,
+		162	Rana_japonica,
+		163	Rana_tsushimensis,
+		164	Rana_kobai,
+		165	Rana_ulma,
+		166	Rana_asiatica,
+		167	Rana_iberica,
+		168	Rana_arvalis,
+		169	Rana_parvipalmata,
+		170	Rana_temporaria,
+		171	Rana_pyrenaica,
+		172	Rana_latastei,
+		173	Rana_italica,
+		174	Rana_dalmatina,
+		175	Rana_graeca,
+		176	Rana_pseudodalmatina,
+		177	Rana_macrocnemis,
+		178	Rana_tavasensis,
+		179	Babina_holsti,
+		180	Babina_subaspera,
+		181	Nidirana_occidentalis,
+		182	Nidirana_pleuraden,
+		183	Nidirana_chapaensis,
+		184	Nidirana_daunchina,
+		185	Nidirana_yeae,
+		186	Nidirana_leishanensis,
+		187	Nidirana_hainanensis,
+		188	Nidirana_okinavana,
+		189	Nidirana_adenopleura,
+		190	Nidirana_nankunensis,
+		191	Nidirana_lini,
+		192	Glandirana_minima,
+		193	Glandirana_emeljanovi,
+		194	Glandirana_rugosa,
+		195	Glandirana_susurra,
+		196	Glandirana_tientaiensis,
+		197	Sanguirana_sanguinea,
+		198	Sanguirana_mearnsi,
+		199	Sanguirana_everetti,
+		200	Sanguirana_luzonensis,
+		201	Sanguirana_igorota,
+		202	Sanguirana_tipanan,
+		203	Sanguirana_aurantipunctata,
+		204	Hylarana_erythraea,
+		205	Hylarana_tytleri,
+		206	Hylarana_macrodactyla,
+		207	Hylarana_taipehensis,
+		208	Hylarana_latouchii,
+		209	Hylarana_attigua,
+		210	Staurois_latopalmatus,
+		211	Staurois_natator,
+		212	Staurois_parvus,
+		213	Staurois_tuberilinguis,
+		214	Staurois_guttatus
+	;
+	TREE * UNTITLED = [&R] (((((((((((((((((133:4.914061,134:4.914061):2.184767,132:7.098828):4.391435,(130:4.745184,131:4.745184):6.74508):2.49303,(((126:1.018736,127:1.018736):5.087855,128:6.106591):6.334092,129:12.440684):1.54261):1.574656,(124:6.199883,125:6.199883):9.358067):1.242357,(((((((119:0.354597,120:0.354597):1.417176,118:1.771773):4.997796,121:6.769569):2.279891,117:9.04946):1.780748,116:10.830208):5.120389,(122:11.684873,123:11.684873):4.265724):0.623399,(114:8.138444,115:8.138444):8.435552):0.226311):1.458918,(((((109:2.767832,110:2.767832):4.241223,108:7.009054):4.694007,107:11.703061):0.891536,((112:2.320966,113:2.320966):1.527451,111:3.848417):8.74618):1.685463,((105:1.357489,106:1.357489):6.925766,104:8.283255):5.996805):3.979164):0.799821,((((((((99:1.565267,100:1.565267):1.302832,(101:2.217826,102:2.217826):0.650272):2.576563,(97:4.84663,98:4.84663):0.598032):1.71364,96:7.158302):2.833998,(94:6.916082,95:6.916082):3.076217):1.058474,103:11.050774):0.946191,((92:7.16728,93:7.16728):1.588389,91:8.755669):3.241296):3.12341,(89:11.105372,90:11.105372):4.015003):3.938671):1.45273,(135:0.000565,136:0.000565):20.511211):1.679672,(87:8.942352,88:8.942352):13.249096):1.911681,(85:6.716426,86:6.716426):17.386703):4.074416,(((((((((((158:0.903416,159:0.903416):1.474934,160:2.37835):3.050035,161:5.428385):0.892688,((155:2.507143,156:2.507143):2.894169,157:5.401313):0.91976):2.761732,162:9.082805):1.594113,154:10.676917):6.350775,((164:6.959417,165:6.959417):3.933703,163:10.89312):6.134572):0.779146,((((((148:2.825873,149:2.825873):1.167114,150:3.992987):5.499559,147:9.492546):1.394682,((152:7.962655,153:7.962655):1.745317,151:9.707973):1.179256):2.511599,146:13.398828):2.348281,((144:9.233876,145:9.233876):3.91404,143:13.147916):2.599193):2.05973):0.747796,((141:4.51152,142:4.51152):9.591654,140:14.103174):4.45146):1.448943,((((((169:2.702099,170:2.702099):8.162409,168:10.864508):2.086773,((172:5.914361,173:5.914361):0.847242,171:6.761603):6.189678):0.902623,167:13.853904):2.310801,((((176:5.206759,177:5.206759):1.196597,178:6.403356):4.629377,175:11.032733):1.819844,174:12.852577):3.312128):2.835295,166:19):1.003577):0.732186,((138:2.146847,139:2.146847):0.452574,137:2.599421):18.136342):7.441782):1.20312,(((((((((184:4.410104,185:4.410104):0.662595,183:5.0727):0.565806,(186:4.142454,187:4.142454):1.496052):2.332272,((188:3.927608,189:3.927608):1.76954,190:5.697149):2.273629):1.218522,191:9.1893):2.641296,(181:3.675012,182:3.675012):8.155584):8.233723,(179:2.939319,180:2.939319):17.125):5.645033,(((((((201:1.510031,202:1.510031):2.917535,200:4.427567):3.230249,203:7.657816):0.742464,(198:4.627316,199:4.627316):3.772964):5.948349,197:14.348629):8.65921,(((194:8.673249,195:8.673249):2.807419,193:11.480667):3.464262,196:14.94493):8.062909):1.169227,192:24.177065):1.532287):2.795257,((((205:6.387854,206:6.387854):4.703059,207:11.090913):3.724543,204:14.815456):11.982649,(208:23.056096,209:23.056097):3.742009):1.706503):0.876056):1.055345,((((((((((((65:5.442446,66:5.442446):0.599082,64:6.041528):0.584597,((68:1.409428,69:1.409428):1.555997,67:2.965426):3.660699):0.508924,63:7.135049):1.943255,((((73:3.06903,74:3.06903):0.39424,72:3.46327):1.875175,71:5.338445):3.012578,70:8.351023):0.727281):0.47839,(((((57:3.711482,58:3.711482):1.085693,56:4.797175):0.550383,59:5.347558):0.973166,55:6.320724):1.884178,((61:4.162652,62:4.162652):2.830553,60:6.993204):1.211698):1.351792):1.922422,((((((51:3.016267,52:3.016267):0.310443,53:3.32671):0.50926,54:3.83597):0.61723,50:4.4532):0.7102,49:5.1634):5.111811,48:10.275211):1.203905):0.098189,47:11.577304):0.17748,46:11.754785):1.318744,((75:9.955682,76:9.955682):1.621203,(77:1.680857,78:1.680857):9.896029):1.496643):13.699356,(((((82:3.412183,83:3.412183):9.732585,81:13.144768):4.576712,84:17.72148):2.102639,80:19.824119):5.321121,79:25.14524):1.627644):0.910007,((((((((40:4.220453,41:4.220453):0.321316,39:4.54177):1.656937,38:6.198707):1.396097,37:7.594804):3.108579,42:10.703382):8.753198,((44:1.650388,45:1.650388):5.331564,43:6.981952):12.474628):3.638239,(35:11.726128,36:11.726128):11.368691):2.105014,34:25.199833):2.483058):2.753119):0.849885,(((((30:4.568992,31:4.568992):4.121214,29:8.690206):4.217003,(27:5.838202,28:5.838202):7.069006):5.705998,(32:13.213446,33:13.213446):5.39976):4.272605,(((25:2.202044,26:2.202045):2.288646,24:4.49069):4.26446,23:8.75515):14.130661):8.400084):2.073807,(((((((((((7:4.073433,8:4.073433):3.336026,9:7.409459):1.014399,6:8.423858):0.527043,5:8.950901):0.357511,4:9.308412):0.264692,10:9.573104):1.616266,(11:9.600193,12:9.600193):1.589177):1.314115,3:12.503485):7.547852,2:20.051336):6.349586,1:26.400922):5.078446,((((13:0.434282,14:0.434282):14.360679,15:14.794961):13.092646,((17:11.557036,18:11.557036):4.272131,16:15.829166):12.05844):2.096825,(((20:14.962555,21:14.962555):10.479711,19:25.442266):2.652001,22:28.094267):1.890164):1.494937):1.880335):4.094001,(((212:2.995525,213:2.995525):11.466765,214:14.46229):7.227026,(210:18.200498,211:18.200498):3.488817):15.764388);
+END;

@@ -1,0 +1,59 @@
+#NEXUS
+[R-package APE, Tue Dec  9 17:40:29 2025]
+
+BEGIN TAXA;
+	DIMENSIONS NTAX = 23;
+	TAXLABELS
+		Micrixalus_frigidus
+		Micrixalus_silvaticus
+		Micrixalus_nigraventris
+		Micrixalus_sairandhri
+		Micrixalus_mallani
+		Micrixalus_nelliyampathi
+		Micrixalus_adonis
+		Micrixalus_herrei
+		Micrixalus_fuscus
+		Micrixalus_kodayari
+		Micrixalus_spelunca
+		Micrixalus_elegans
+		Micrixalus_thampii
+		Micrixalus_nudis
+		Micrixalus_kurichiyari
+		Micrixalus_candidus
+		Micrixalus_niluvasei
+		Micrixalus_gadgili
+		Micrixalus_sali
+		Micrixalus_phyllophilus
+		Micrixalus_kottigeharensis
+		Micrixalus_saxicola
+		Micrixalus_specca
+	;
+END;
+BEGIN TREES;
+	TRANSLATE
+		1	Micrixalus_frigidus,
+		2	Micrixalus_silvaticus,
+		3	Micrixalus_nigraventris,
+		4	Micrixalus_sairandhri,
+		5	Micrixalus_mallani,
+		6	Micrixalus_nelliyampathi,
+		7	Micrixalus_adonis,
+		8	Micrixalus_herrei,
+		9	Micrixalus_fuscus,
+		10	Micrixalus_kodayari,
+		11	Micrixalus_spelunca,
+		12	Micrixalus_elegans,
+		13	Micrixalus_thampii,
+		14	Micrixalus_nudis,
+		15	Micrixalus_kurichiyari,
+		16	Micrixalus_candidus,
+		17	Micrixalus_niluvasei,
+		18	Micrixalus_gadgili,
+		19	Micrixalus_sali,
+		20	Micrixalus_phyllophilus,
+		21	Micrixalus_kottigeharensis,
+		22	Micrixalus_saxicola,
+		23	Micrixalus_specca
+	;
+	TREE * UNTITLED = [&R] ((((((((((15:8.079077,16:8.079077):7.322482,17:15.401559):5.043795,(18:5.684007,19:5.684007):14.761348):2.027248,(((13:5.166251,14:5.166251):2.173301,12:7.339552):8.689128,11:16.02868):6.443922):1.085719,((((6:9.038309,7:9.038309):2.59244,(8:7.933864,9:7.933864):3.696884):0.530184,5:12.160933):3.521719,10:15.682652):7.875669):0.728847,4:24.287169):0.550047,20:24.837216):0.834044,((22:10.566827,23:10.566827):2.210016,21:12.776843):12.894418):1.78088,3:27.45214):1.784844,(1:16.223225,2:16.223225):13.013759);
+END;
