@@ -1,0 +1,437 @@
+#NEXUS
+[R-package APE, Tue Dec  9 17:23:31 2025]
+
+BEGIN TAXA;
+	DIMENSIONS NTAX = 212;
+	TAXLABELS
+		Atympanophrys_shapingensis
+		Atympanophrys_gigantica
+		Atympanophrys_nankiangensis
+		Brachytarsophrys_feae
+		Brachytarsophrys_chuannanensis
+		Brachytarsophrys_qiannanensis
+		Brachytarsophrys_carinense
+		Brachytarsophrys_popei
+		Brachytarsophrys_orientalis
+		Brachytarsophrys_platyparietus
+		Pelobatrachus_stejnegeri
+		Pelobatrachus_kobayashii
+		Pelobatrachus_ligayae
+		Pelobatrachus_edwardinae
+		Xenophrys_auralensis
+		Xenophrys_lekaguli
+		Xenophrys_takensis
+		Xenophrys_parva
+		Megophrys_montana
+		Xenophrys_zhangi
+		Xenophrys_robusta
+		Xenophrys_medogensis
+		Xenophrys_mangshanensis
+		Xenophrys_major
+		Xenophrys_glandulosa
+		Xenophrys_periosa
+		Xenophrys_himalayana
+		Xenophrys_flavipunctata
+		Xenophrys_oreocrypta
+		Xenophrys_megacephala
+		Xenophrys_oropedion
+		Xenophrys_ancrae
+		Xenophrys_serchhipii
+		Xenophrys_zunhebotoensis
+		Boulenophrys_rubrimera
+		Boulenophrys_angka
+		Boulenophrys_palpebralespinosa
+		Boulenophrys_jingdongensis
+		Boulenophrys_omeimontis
+		Boulenophrys_binlingensis
+		Boulenophrys_qianbeiensis
+		Boulenophrys_sangzhiensis
+		Boulenophrys_spinata
+		Boulenophrys_binchuanensis
+		Boulenophrys_daweimontis
+		Boulenophrys_wuliangshanensis
+		Boulenophrys_boettgeri
+		Boulenophrys_liboensis
+		Boulenophrys_caudoprocta
+		Boulenophrys_jinggangensis
+		Boulenophrys_kuatunensis
+		Boulenophrys_fengshunensis
+		Boulenophrys_puningensis
+		Boulenophrys_nanlingensis
+		Boulenophrys_lini
+		Boulenophrys_hungtai
+		Boulenophrys_insularis
+		Boulenophrys_cheni
+		Boulenophrys_wugongensis
+		Boulenophrys_dongguanensis
+		Boulenophrys_nankunensis
+		Boulenophrys_ombrophila
+		Boulenophrys_obesa
+		Boulenophrys_shimentaina
+		Boulenophrys_brachykolos
+		Boulenophrys_lishuiensis
+		Boulenophrys_xianjuensis
+		Boulenophrys_mufumontana
+		Boulenophrys_acuta
+		Boulenophrys_leishanensis
+		Boulenophrys_jiulianensis
+		Boulenophrys_wushanensis
+		Boulenophrys_baolongensis
+		Boulenophrys_minor
+		Boulenophrys_jiangi
+		Boulenophrys_frigida
+		Ophryophryne_hansi
+		Ophryophryne_microstoma
+		Ophryophryne_elfina
+		Ophryophryne_gerti
+		Ophryophryne_synoria
+		Megophrys_parallela
+		Megophrys_lancip
+		Leptobrachella_kajangensis
+		Leptobrachella_heteropus
+		Leptobrachella_sola
+		Leptobrachella_kecil
+		Leptobrachella_mjobergi
+		Leptobrachella_brevicrus
+		Leptobrachella_baluensis
+		Leptobrachella_juliandringi
+		Leptobrachella_parva
+		Leptobrachella_gracilis
+		Leptobrachella_maura
+		Leptobrachella_marmorata
+		Leptobrachella_hamidi
+		Leptobrachella_arayai
+		Leptobrachella_fritinniens
+		Leptobrachella_picta
+		Leptobrachella_dringi
+		Leptobrachella_sabahmontana
+		Leptobrachella_neangi
+		Leptobrachella_melanoleuca
+		Leptobrachella_aspera
+		Leptobrachella_aerea
+		Leptobrachella_minima
+		Leptobrachella_pelodytoides
+		Leptobrachella_ventripunctata
+		Leptobrachella_shangsiensis
+		Leptobrachella_pluvialis
+		Leptobrachella_bourreti
+		Leptobrachella_nyx
+		Leptobrachella_nahangensis
+		Leptobrachella_petrops
+		Leptobrachella_yingjiangensis
+		Leptobrachella_tamdil
+		Leptobrachella_khasiorum
+		Leptobrachella_wulingensis
+		Leptobrachella_fuliginosa
+		Leptobrachella_alpina
+		Leptobrachella_eos
+		Leptobrachella_dorsospina
+		Leptobrachella_yeae
+		Leptobrachella_oshanensis
+		Leptobrachella_bijie
+		Leptobrachella_jinshaensis
+		Leptobrachella_purpuraventra
+		Leptobrachella_murphyi
+		Leptobrachella_tengchongensis
+		Leptobrachella_maoershanensis
+		Leptobrachella_liui
+		Leptobrachella_laui
+		Leptobrachella_sungi
+		Leptobrachella_firthi
+		Leptobrachella_tuberosa
+		Leptobrachella_macrops
+		Leptobrachella_pallida
+		Leptobrachella_bidoupensis
+		Leptobrachella_pyrrhops
+		Leptobrachella_ardens
+		Leptobrachella_rowleyae
+		Leptobrachella_melica
+		Leptobrachella_applebyi
+		Leptobrachella_crocea
+		Leptobrachella_botsfordi
+		Scutiger_wuguanfui
+		Scutiger_gongshanensis
+		Scutiger_spinosus
+		Scutiger_nyingchiensis
+		Scutiger_occidentalis
+		Scutiger_muliensis
+		Scutiger_glandulatus
+		Scutiger_mammatus
+		Scutiger_tuberculatus
+		Scutiger_jiulongensis
+		Scutiger_boulengeri
+		Scutiger_liupanensis
+		Scutiger_ghunsa
+		Scutiger_sikimmensis
+		Scutiger_nepalensis
+		Scutiger_ningshanensis
+		Scutiger_chintingensis
+		Scutiger_tengchongensis
+		Oreolalax_rhodostigmatus
+		Oreolalax_schmidti
+		Oreolalax_pingii
+		Oreolalax_lichuanensis
+		Oreolalax_multipunctatus
+		Oreolalax_omeimontis
+		Oreolalax_popei
+		Oreolalax_longmenmontis
+		Oreolalax_nanjiangensis
+		Oreolalax_chuanbeiensis
+		Oreolalax_sterlingae
+		Oreolalax_xiangchengensis
+		Oreolalax_major
+		Oreolalax_liangbeiensis
+		Oreolalax_rugosus
+		Oreolalax_jingdongensis
+		Leptobrachium_bompu
+		Leptobrachium_tagbanorum
+		Leptobrachium_mangyanorum
+		Leptobrachium_hasseltii
+		Leptobrachium_smithi
+		Leptobrachium_rakhinense
+		Leptobrachium_ingeri
+		Leptobrachium_nigrops
+		Leptobrachium_kanowitense
+		Leptobrachium_hendricksoni
+		Leptobrachium_lumadorum
+		Leptobrachium_montanum
+		Leptobrachium_abbotti
+		Leptobrachium_waysepuntiense
+		Leptobrachium_gunungense
+		Leptobrachium_chapaense
+		Leptobrachium_ailaonicum
+		Leptobrachium_tengchongense
+		Leptobrachium_boringii
+		Leptobrachium_liui
+		Leptobrachium_leishanense
+		Leptobrachium_promustache
+		Leptobrachium_huashen
+		Leptobrachium_leucops
+		Leptobrachium_hainanense
+		Leptobrachium_guangxiense
+		Leptobrachium_banae
+		Leptobrachium_xanthospilum
+		Leptobrachium_buchardi
+		Leptobrachium_ngoclinhense
+		Leptobrachium_xanthops
+		Leptobrachium_lunatum
+		Leptobrachium_mouhoti
+	;
+END;
+BEGIN TREES;
+	TRANSLATE
+		1	Atympanophrys_shapingensis,
+		2	Atympanophrys_gigantica,
+		3	Atympanophrys_nankiangensis,
+		4	Brachytarsophrys_feae,
+		5	Brachytarsophrys_chuannanensis,
+		6	Brachytarsophrys_qiannanensis,
+		7	Brachytarsophrys_carinense,
+		8	Brachytarsophrys_popei,
+		9	Brachytarsophrys_orientalis,
+		10	Brachytarsophrys_platyparietus,
+		11	Pelobatrachus_stejnegeri,
+		12	Pelobatrachus_kobayashii,
+		13	Pelobatrachus_ligayae,
+		14	Pelobatrachus_edwardinae,
+		15	Xenophrys_auralensis,
+		16	Xenophrys_lekaguli,
+		17	Xenophrys_takensis,
+		18	Xenophrys_parva,
+		19	Megophrys_montana,
+		20	Xenophrys_zhangi,
+		21	Xenophrys_robusta,
+		22	Xenophrys_medogensis,
+		23	Xenophrys_mangshanensis,
+		24	Xenophrys_major,
+		25	Xenophrys_glandulosa,
+		26	Xenophrys_periosa,
+		27	Xenophrys_himalayana,
+		28	Xenophrys_flavipunctata,
+		29	Xenophrys_oreocrypta,
+		30	Xenophrys_megacephala,
+		31	Xenophrys_oropedion,
+		32	Xenophrys_ancrae,
+		33	Xenophrys_serchhipii,
+		34	Xenophrys_zunhebotoensis,
+		35	Boulenophrys_rubrimera,
+		36	Boulenophrys_angka,
+		37	Boulenophrys_palpebralespinosa,
+		38	Boulenophrys_jingdongensis,
+		39	Boulenophrys_omeimontis,
+		40	Boulenophrys_binlingensis,
+		41	Boulenophrys_qianbeiensis,
+		42	Boulenophrys_sangzhiensis,
+		43	Boulenophrys_spinata,
+		44	Boulenophrys_binchuanensis,
+		45	Boulenophrys_daweimontis,
+		46	Boulenophrys_wuliangshanensis,
+		47	Boulenophrys_boettgeri,
+		48	Boulenophrys_liboensis,
+		49	Boulenophrys_caudoprocta,
+		50	Boulenophrys_jinggangensis,
+		51	Boulenophrys_kuatunensis,
+		52	Boulenophrys_fengshunensis,
+		53	Boulenophrys_puningensis,
+		54	Boulenophrys_nanlingensis,
+		55	Boulenophrys_lini,
+		56	Boulenophrys_hungtai,
+		57	Boulenophrys_insularis,
+		58	Boulenophrys_cheni,
+		59	Boulenophrys_wugongensis,
+		60	Boulenophrys_dongguanensis,
+		61	Boulenophrys_nankunensis,
+		62	Boulenophrys_ombrophila,
+		63	Boulenophrys_obesa,
+		64	Boulenophrys_shimentaina,
+		65	Boulenophrys_brachykolos,
+		66	Boulenophrys_lishuiensis,
+		67	Boulenophrys_xianjuensis,
+		68	Boulenophrys_mufumontana,
+		69	Boulenophrys_acuta,
+		70	Boulenophrys_leishanensis,
+		71	Boulenophrys_jiulianensis,
+		72	Boulenophrys_wushanensis,
+		73	Boulenophrys_baolongensis,
+		74	Boulenophrys_minor,
+		75	Boulenophrys_jiangi,
+		76	Boulenophrys_frigida,
+		77	Ophryophryne_hansi,
+		78	Ophryophryne_microstoma,
+		79	Ophryophryne_elfina,
+		80	Ophryophryne_gerti,
+		81	Ophryophryne_synoria,
+		82	Megophrys_parallela,
+		83	Megophrys_lancip,
+		84	Leptobrachella_kajangensis,
+		85	Leptobrachella_heteropus,
+		86	Leptobrachella_sola,
+		87	Leptobrachella_kecil,
+		88	Leptobrachella_mjobergi,
+		89	Leptobrachella_brevicrus,
+		90	Leptobrachella_baluensis,
+		91	Leptobrachella_juliandringi,
+		92	Leptobrachella_parva,
+		93	Leptobrachella_gracilis,
+		94	Leptobrachella_maura,
+		95	Leptobrachella_marmorata,
+		96	Leptobrachella_hamidi,
+		97	Leptobrachella_arayai,
+		98	Leptobrachella_fritinniens,
+		99	Leptobrachella_picta,
+		100	Leptobrachella_dringi,
+		101	Leptobrachella_sabahmontana,
+		102	Leptobrachella_neangi,
+		103	Leptobrachella_melanoleuca,
+		104	Leptobrachella_aspera,
+		105	Leptobrachella_aerea,
+		106	Leptobrachella_minima,
+		107	Leptobrachella_pelodytoides,
+		108	Leptobrachella_ventripunctata,
+		109	Leptobrachella_shangsiensis,
+		110	Leptobrachella_pluvialis,
+		111	Leptobrachella_bourreti,
+		112	Leptobrachella_nyx,
+		113	Leptobrachella_nahangensis,
+		114	Leptobrachella_petrops,
+		115	Leptobrachella_yingjiangensis,
+		116	Leptobrachella_tamdil,
+		117	Leptobrachella_khasiorum,
+		118	Leptobrachella_wulingensis,
+		119	Leptobrachella_fuliginosa,
+		120	Leptobrachella_alpina,
+		121	Leptobrachella_eos,
+		122	Leptobrachella_dorsospina,
+		123	Leptobrachella_yeae,
+		124	Leptobrachella_oshanensis,
+		125	Leptobrachella_bijie,
+		126	Leptobrachella_jinshaensis,
+		127	Leptobrachella_purpuraventra,
+		128	Leptobrachella_murphyi,
+		129	Leptobrachella_tengchongensis,
+		130	Leptobrachella_maoershanensis,
+		131	Leptobrachella_liui,
+		132	Leptobrachella_laui,
+		133	Leptobrachella_sungi,
+		134	Leptobrachella_firthi,
+		135	Leptobrachella_tuberosa,
+		136	Leptobrachella_macrops,
+		137	Leptobrachella_pallida,
+		138	Leptobrachella_bidoupensis,
+		139	Leptobrachella_pyrrhops,
+		140	Leptobrachella_ardens,
+		141	Leptobrachella_rowleyae,
+		142	Leptobrachella_melica,
+		143	Leptobrachella_applebyi,
+		144	Leptobrachella_crocea,
+		145	Leptobrachella_botsfordi,
+		146	Scutiger_wuguanfui,
+		147	Scutiger_gongshanensis,
+		148	Scutiger_spinosus,
+		149	Scutiger_nyingchiensis,
+		150	Scutiger_occidentalis,
+		151	Scutiger_muliensis,
+		152	Scutiger_glandulatus,
+		153	Scutiger_mammatus,
+		154	Scutiger_tuberculatus,
+		155	Scutiger_jiulongensis,
+		156	Scutiger_boulengeri,
+		157	Scutiger_liupanensis,
+		158	Scutiger_ghunsa,
+		159	Scutiger_sikimmensis,
+		160	Scutiger_nepalensis,
+		161	Scutiger_ningshanensis,
+		162	Scutiger_chintingensis,
+		163	Scutiger_tengchongensis,
+		164	Oreolalax_rhodostigmatus,
+		165	Oreolalax_schmidti,
+		166	Oreolalax_pingii,
+		167	Oreolalax_lichuanensis,
+		168	Oreolalax_multipunctatus,
+		169	Oreolalax_omeimontis,
+		170	Oreolalax_popei,
+		171	Oreolalax_longmenmontis,
+		172	Oreolalax_nanjiangensis,
+		173	Oreolalax_chuanbeiensis,
+		174	Oreolalax_sterlingae,
+		175	Oreolalax_xiangchengensis,
+		176	Oreolalax_major,
+		177	Oreolalax_liangbeiensis,
+		178	Oreolalax_rugosus,
+		179	Oreolalax_jingdongensis,
+		180	Leptobrachium_bompu,
+		181	Leptobrachium_tagbanorum,
+		182	Leptobrachium_mangyanorum,
+		183	Leptobrachium_hasseltii,
+		184	Leptobrachium_smithi,
+		185	Leptobrachium_rakhinense,
+		186	Leptobrachium_ingeri,
+		187	Leptobrachium_nigrops,
+		188	Leptobrachium_kanowitense,
+		189	Leptobrachium_hendricksoni,
+		190	Leptobrachium_lumadorum,
+		191	Leptobrachium_montanum,
+		192	Leptobrachium_abbotti,
+		193	Leptobrachium_waysepuntiense,
+		194	Leptobrachium_gunungense,
+		195	Leptobrachium_chapaense,
+		196	Leptobrachium_ailaonicum,
+		197	Leptobrachium_tengchongense,
+		198	Leptobrachium_boringii,
+		199	Leptobrachium_liui,
+		200	Leptobrachium_leishanense,
+		201	Leptobrachium_promustache,
+		202	Leptobrachium_huashen,
+		203	Leptobrachium_leucops,
+		204	Leptobrachium_hainanense,
+		205	Leptobrachium_guangxiense,
+		206	Leptobrachium_banae,
+		207	Leptobrachium_xanthospilum,
+		208	Leptobrachium_buchardi,
+		209	Leptobrachium_ngoclinhense,
+		210	Leptobrachium_xanthops,
+		211	Leptobrachium_lunatum,
+		212	Leptobrachium_mouhoti
+	;
+	TREE * UNTITLED = [&R] (((((((((((((211:3.092174,212:3.092174):4.639654,210:7.731828):3.660327,(208:8.545024,209:8.545024):2.847131):1.847538,(206:12.034023,207:12.034023):1.205669):1.10041,(204:2.459969,205:2.459969):11.880133):1.552707,203:15.892809):16.532125,(((((((199:5.597398,200:5.597398):2.681059,198:8.278458):0.00059,197:8.279047):1.06908,196:9.348127):1.809071,201:11.157198):3.175173,202:14.332371):3.910876,195:18.243247):14.181687):5.726603,(((((((192:3.419418,193:3.419418):5.60685,191:9.026269):3.439419,194:12.465688):2.462756,190:14.928444):12.73562,(((186:0.000671,187:0.000671):15.924049,188:15.924721):8.613223,189:24.537944):3.126121):1.021088,((184:7.67349,185:7.67349):14.852892,183:22.526382):6.15877):5.258626,(181:6.044946,182:6.044946):27.898832):4.207759):0.828047,180:38.979584):1.054154,(((((((170:0.00046,171:0.00046):3.674172,172:3.674632):0.377631,173:4.052263):1.324662,169:5.376925):5.014352,168:10.391277):8.99714,(((165:1.735099,166:1.735099):4.80841,167:6.543509):10.415848,164:16.959356):2.429061):2.370718,(((((176:1.580389,177:1.580389):0.977175,178:2.557564):2.159904,175:4.717467):5.917274,179:10.634742):6.869289,174:17.50403):4.255105):18.274602):0.996926,((((((((((155:0.471614,156:0.471614):2.804678,157:3.276293):1.388212,(153:3.940747,154:3.940747):0.723757):1.824,(151:5.374134,152:5.374134):1.114371):4.467575,(((159:8.995195,160:8.995195):0.927938,158:9.923133):0.791426,(161:8.290509,162:8.290509):2.42405):0.241522):0.778748,(149:1.41302,150:1.41302):10.321808):0.894094,163:12.628922):1.351044,148:13.979966):6.643297,147:20.623264):3.93535,146:24.558614):16.47205):12.251263,((((((((((((((((((124:1.584193,125:1.584193):2.593823,126:4.178016):2.522744,127:6.70076):1.759366,123:8.460126):1.430361,(121:8.425545,122:8.425545):1.464943):3.879892,120:13.770379):2.156521,(118:7.485652,119:7.485652):8.441248):1.240727,128:17.167628):0.771203,129:17.938831):1.022253,((116:1.645727,117:1.645727):13.604629,115:15.250357):3.710727):0.506025,114:19.467108):2.046932,((131:10.422411,132:10.42241):2.971972,130:13.394382):8.119659):2.289481,(((((107:2.553551,108:2.553551):10.896832,106:13.450384):1.945852,(104:11.610049,105:11.610049):3.786186):2.601701,(109:15.262107,110:15.262107):2.73583):2.248751,((111:8.272862,112:8.272862):6.279645,113:14.552507):5.694181):3.556834):2.603711,(133:24.921748,134:24.921748):1.485485):4.354935,(((((((137:10.531228,138:10.531228):2.758358,139:13.289587):1.220858,136:14.510445):4.036415,(((142:6.304113,143:6.304113):1.59774,141:7.901853):0.001006,140:7.902859):10.644001):2.946086,135:21.492946):2.346592,144:23.839537):3.127926,145:26.967463):3.794705):3.158014,(102:23.903066,103:23.903066):10.017116):11.516744,((((((96:7.388273,97:7.388273):1.011733,95:8.400006):7.477931,94:15.877937):3.652334,(((100:6.845849,101:6.845849):3.952113,99:10.797962):1.263634,98:12.061596):7.468674):8.042607,93:27.572878):13.096513,(((89:15.489383,90:15.489383):5.17081,(91:0.99685,92:0.99685):19.663343):5.289246,88:25.94944):14.719952):4.767535):1.82495,(((85:16.630797,86:16.630797):10.326279,87:26.957076):11.054545,84:38.011622):9.250255):6.02005):13.128149,(((((((((((((((((((56:2.67273,57:2.67273):2.900356,58:5.573086):1.047731,(54:4.462385,55:4.462385):2.158431):0.437028,(((60:3.428921,61:3.428921):2.856721,59:6.285643):0.000727,(62:4.519294,63:4.519294):1.767076):0.771475):0.491453,((52:6.826015,53:6.826015):0.124345,51:6.95036):0.598938):0.215889,(64:7.577332,65:7.577332):0.187855):0.336159,(66:4.52324,67:4.52324):3.578106):0.223159,50:8.324505):0.753397,((48:6.097023,49:6.097023):1.798465,47:7.895488):1.182414):0.002121,68:9.080024):2.027803,((((72:5.268557,73:5.268557):3.246951,71:8.515507):0.001554,70:8.517061):1.621048,69:10.13811):0.969718):4.408772,(74:12.191837,75:12.191837):3.324763):1.339301,(((((((42:1.653192,43:1.653192):0.771602,41:2.424794):1.368441,40:3.793235):2.90909,44:6.702325):1.038356,(38:6.70978,39:6.70978):1.0309):1.526938,((36:7.036136,37:7.036136):1.454472,35:8.490608):0.77701):1.582708,(45:9.409893,46:9.409893):1.440434):6.005574):0.935361,76:17.791262):10.752697,(((80:10.347056,81:10.347056):5.309744,79:15.6568):4.491639,(77:13.275863,78:13.275863):6.872577):8.395519):4.906297,(82:22.617223,83:22.617223):10.833032):0.443325,((((((((26:5.079351,27:5.079351):4.264867,25:9.344219):1.411117,(28:9.527694,29:9.527694):1.227641):1.892356,(23:9.913203,24:9.913203):2.734489):1.107969,((21:4.370512,22:4.370512):7.154313,20:11.524825):2.230836):3.18442,19:16.940081):6.695732,(((17:11.857485,18:11.857485):3.564185,16:15.42167):0.001156,15:15.422825):8.212987):3.658442,((((33:13.496259,34:13.496259):1.739958,32:15.236217):1.317802,31:16.554019):2.865906,30:19.419926):7.874329):6.599326):2.040598,(((13:13.54323,14:13.54323):4.358749,12:17.90198):3.283057,11:21.185037):14.749141):1.02259,(((((((8:2.90575,9:2.90575):0.257458,7:3.163208):1.808869,6:4.972077):2.621057,5:7.593134):0.90211,10:8.495244):1.602898,4:10.098142):17.390075,((1:5.546372,2:5.546372):3.02267,3:8.569042):18.919175):9.468552):29.453307);
+END;

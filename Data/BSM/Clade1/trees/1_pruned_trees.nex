@@ -1,0 +1,31 @@
+#NEXUS
+[R-package APE, Tue Dec  9 17:21:28 2025]
+
+BEGIN TAXA;
+	DIMENSIONS NTAX = 9;
+	TAXLABELS
+		Barbourula_kalimantanensis
+		Barbourula_busuangensis
+		Bombina_orientalis
+		Bombina_bombina
+		Bombina_variegata
+		Bombina_maxima
+		Bombina_microdeladigitora
+		Bombina_fortinuptialis
+		Bombina_lichuanensis
+	;
+END;
+BEGIN TREES;
+	TRANSLATE
+		1	Barbourula_kalimantanensis,
+		2	Barbourula_busuangensis,
+		3	Bombina_orientalis,
+		4	Bombina_bombina,
+		5	Bombina_variegata,
+		6	Bombina_maxima,
+		7	Bombina_microdeladigitora,
+		8	Bombina_fortinuptialis,
+		9	Bombina_lichuanensis
+	;
+	TREE * UNTITLED = [&R] (((((8:2.019368,9:2.019368):0.902442,7:2.92181):4.733378,6:7.655187):10.910975,((4:9.507755,5:9.507755):6.380762,3:15.888517):2.677645):30.396415,(1:23.499862,2:23.499862):25.462715);
+END;
