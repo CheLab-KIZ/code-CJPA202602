@@ -1,0 +1,11 @@
+region,sampled_species,sampling_pct,in_situ_events,in_situ_corrected,in_situ_per_species,emigration_events,emigration_corrected,emigration_per_species,immigration_events,immigration_corrected,immigration_per_species
+Indochina,365,66,271.0,411.7,0.74,155.1,235.6,0.42,52.3,79.5,0.14
+India,237,65,211.7,326.5,0.89,12.7,19.6,0.05,14.5,22.3,0.06
+Borneo,145,67,94.7,141.3,0.65,47.0,70.2,0.32,28.8,43.0,0.20
+Southern China,169,68,89.3,132.1,0.53,43.7,64.7,0.26,59.4,87.9,0.35
+Philippines,74,72,48.5,67.1,0.66,5.2,7.2,0.07,18.2,25.3,0.25
+Himalaya,65,70,20.2,28.7,0.31,11.7,16.7,0.18,35.6,50.7,0.55
+Sumatra–Java,72,50,19.3,38.7,0.27,19.7,39.5,0.27,39.1,78.2,0.54
+Hengduan Mountains,55,68,17.7,26.2,0.32,16.9,25.0,0.31,26.7,39.5,0.49
+Thai–Malay Peninsula,67,61,15.7,25.9,0.23,14.1,23.3,0.21,39.2,64.8,0.59
+Japan,34,71,11.5,16.1,0.34,4.2,5.9,0.12,16.6,23.3,0.49

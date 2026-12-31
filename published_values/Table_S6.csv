@@ -1,0 +1,13 @@
+period,process,events,lineage_Myr,rate,rate_2.5,rate_97.5
+Paleogene,All dispersal into and out of Indochina,17.9,448,0.040,0.027,0.058
+Paleogene,Upstream emigration,3.7,448,0.008,0.002,0.014
+Paleogene,Downstream emigration,8.6,448,0.019,0.014,0.026
+Paleogene,In situ speciation,24.8,448,0.055,0.046,0.062
+Miocene,All dispersal into and out of Indochina,100.9,2384,0.042,0.038,0.047
+Miocene,Upstream emigration,38.0,2384,0.016,0.014,0.019
+Miocene,Downstream emigration,31.4,2384,0.013,0.010,0.016
+Miocene,In situ speciation,135.5,2384,0.057,0.054,0.059
+Plio-Pleistocene,All dispersal into and out of Indochina,88.5,1834,0.048,0.043,0.052
+Plio-Pleistocene,Upstream emigration,46.8,1834,0.025,0.021,0.029
+Plio-Pleistocene,Downstream emigration,11.5,1834,0.006,0.004,0.008
+Plio-Pleistocene,In situ speciation,110.7,1834,0.060,0.057,0.063

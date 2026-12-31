@@ -1,0 +1,19 @@
+quantity,value,digits,where
+in_situ_mean,799.6,1,Results
+dispersal_mean,330.4,1,Results
+in_situ_share_pct,70.8,1,"Abstract, Results"
+Indochina_in_situ_pct,33.9,1,Fig. 1B
+Indochina_dispersal_pct,31.4,1,Fig. 1B
+reversal_median_Ma,15.7,1,"Abstract, Results"
+reversal_low_Ma,13.4,1,Results
+reversal_high_Ma,19.1,1,Results
+jackknife_min_Ma,12.6,1,Results
+jackknife_max_Ma,17.6,1,Results
+jackknife_max_shift_Myr,3.06,2,Results
+genera_both_directions,15,0,Fig. S3
+genera_upstream_younger,13,0,Fig. S3
+Sunda_land_20Ma_pct,54,0,Fig. S2
+Sunda_land_15Ma_pct,49,0,Discussion
+Sunda_land_10Ma_pct,38,0,Discussion
+Sunda_land_5Ma_pct,27,0,Discussion
+Sunda_land_0Ma_pct,24,0,Fig. S2
